@@ -1,0 +1,1 @@
+Welcome to the kohana_module wiki!
