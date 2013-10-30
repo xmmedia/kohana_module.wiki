@@ -6,4 +6,7 @@ Here are the changes that need to happen in a site to make the change:
 UPDATE `permission` SET `permission` = REPLACE(`permission`, 'cl4admin', 'xmadmin');
 ```
 
-JavaScript: the variable `cl4_in_debug` has changed to `in_debug` in the default views.
+**JavaScript:** the variable `cl4_in_debug` has changed to `in_debug` in the default views.
+
+**Views:** some of the views have been reorganized.
+* `cl4/forms` has moved to `forms`
