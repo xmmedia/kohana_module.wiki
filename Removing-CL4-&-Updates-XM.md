@@ -3,7 +3,7 @@ CL4 & CL4Base have been combined with XM to simplify setup (and a number of othe
 Here are the changes that need to happen in a site to make the change:
 
 ```sql
-UPDATE `permission` SET `permission` = REPLACE(`permission`, 'cl4admin', 'xmadmin');
+UPDATE `permission` SET `permission` = REPLACE(`permission`, 'cl4admin', 'xm_db_admin');
 ```
 
 **JavaScript:** the variable `cl4_in_debug` has changed to `in_debug` in the default views.
