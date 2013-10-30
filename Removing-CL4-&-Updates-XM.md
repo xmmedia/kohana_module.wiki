@@ -9,4 +9,4 @@ UPDATE `permission` SET `permission` = REPLACE(`permission`, 'cl4admin', 'xmadmi
 **JavaScript:** the variable `cl4_in_debug` has changed to `in_debug` in the default views.
 
 **Views:** some of the views have been reorganized.
-* `cl4/forms` has moved to `forms`
+* Views have been changed from `cl4/cl4[name]` to `xm/[name]`, so `cl4/cl4account` to `xm/account`, `cl4/cl4admin` to `xm/db_admin`, and `cl4/cl4login` to `xm/login`.
