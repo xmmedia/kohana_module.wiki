@@ -49,3 +49,8 @@ When updating the server, delete the following folders:
 * `modules/cl4`
 * `modules/cl4base`
 Note that Beanstalk deployments don't automatically delete these folders.
+
+### PHP
+In most cases, replacing cl4 with xm works, but it's recommended to check for the following special cases first:
+- `cl4admin` changes to `xm_db_admin`.
+- `CL4::` changes to `XM::`
