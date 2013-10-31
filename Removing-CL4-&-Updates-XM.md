@@ -1,6 +1,6 @@
 CL4 & CL4Base have been combined with XM to simplify setup (and a number of other reasons related to coding).
 
-Here are the changes that need to happen in a site to make the change:
+Here are instructions and changes that need to be made to update to Kohana 3.3.1:
 
 ### Submodules
 
