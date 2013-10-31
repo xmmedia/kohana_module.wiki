@@ -30,6 +30,9 @@ The following is are a couple db updates that are also included in the latest ve
 ```sql
 ALTER TABLE  `group` ADD  `privileged` TINYINT( 1 ) UNSIGNED NOT NULL;
 INSERT INTO `permission` VALUES (NULL, 'user_admin/group/privileged', 'User Admin - Access to Privileged Groups', 'Allows the user to add and remove privileged groups from a user or change the permissions on the groups.');
+-- add the permission to the sys admin & admin groups, but will need to set the perm ID from the previous query
+INSERT INTO `group_permission` VALUES(NULL, 1, [???]);
+INSERT INTO `group_permission` VALUES(NULL, 2, [???]);
 ```
 
 ### CSS
