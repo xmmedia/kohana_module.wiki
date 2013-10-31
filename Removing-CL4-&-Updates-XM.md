@@ -1,5 +1,7 @@
 CL4 & CL4Base have been combined with XM to simplify setup (and a number of other reasons related to coding).
 
+These changes have all been completed on the [XM Template](https://github.com/xmmedia/xm_template).
+
 Here are instructions and changes that need to be made to update to Kohana 3.3.1:
 
 ### Submodules
@@ -17,7 +19,16 @@ The cl4, cl4base, cl4_docroot modules need to be removed.
 UPDATE `permission` SET `permission` = REPLACE(`permission`, 'cl4admin', 'xm_db_admin');
 ```
 
+### CSS
+Change all cl4 imports and mixins (a find/replace will probably work).
+Copy the compass scripts from the template site.
+Remove the the cl4 folders and sprite images inside the images dir.
+Update the `_private_nav.scss` from the template—may need to re-add the additional menus to lists/items.
+Run the `compass_create.sh` and then `compass_compile.sh` scripts or use codekit to do the compilation.
+
 ### JavaScript
+In `html/js/private.js` and possibly `html/js/public.js`, change the codekit prepends for cl4 to xm.
+Manually compile both files in codekit.
 The variable `cl4_in_debug` has changed to `in_debug` in the default views.
 
 ### Views
