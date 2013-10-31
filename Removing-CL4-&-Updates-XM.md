@@ -10,3 +10,9 @@ UPDATE `permission` SET `permission` = REPLACE(`permission`, 'cl4admin', 'xm_db_
 
 **Views:** some of the views have been reorganized.
 * Views have been changed from `cl4/cl4[name]` to `xm/[name]`, so `cl4/cl4account` to `xm/account`, `cl4/cl4admin` to `xm/db_admin`, and `cl4/cl4login` to `xm/login`.
+
+### Server
+When updating the server, delete the following folders:
+* `html/cl4`
+* `modules/cl4`
+* `modules/cl4base`
