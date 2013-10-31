@@ -20,16 +20,16 @@ UPDATE `permission` SET `permission` = REPLACE(`permission`, 'cl4admin', 'xm_db_
 ```
 
 ### CSS
-Change all cl4 imports and mixins (a find/replace will probably work).
-Copy the compass scripts from the template site.
-Remove the the cl4 folders and sprite images inside the images dir.
-Update the `_private_nav.scss` from the template—may need to re-add the additional menus to lists/items.
-Run the `compass_create.sh` and then `compass_compile.sh` scripts or use codekit to do the compilation.
+1. Change all cl4 imports and mixins (a find/replace will probably work).
+2. Copy the compass scripts from the template site.
+3. Remove the the cl4 folders and sprite images inside the images dir.
+4. Update the `_private_nav.scss` from the template—may need to re-add the additional menus to lists/items.
+5. Run the `compass_create.sh` and then `compass_compile.sh` scripts or use codekit to do the compilation.
 
 ### JavaScript
-In `html/js/private.js` and possibly `html/js/public.js`, change the codekit prepends for cl4 to xm.
-Manually compile both files in codekit.
-The variable `cl4_in_debug` has changed to `in_debug` in the default views.
+1. In `html/js/private.js` and possibly `html/js/public.js`, change the codekit prepends for cl4 to xm.
+2. Manually compile both files in codekit.
+3. The variable `cl4_in_debug` has changed to `in_debug` in the default views.
 
 ### Views
 Some of the views have been reorganized.
