@@ -12,7 +12,14 @@ The cl4, cl4base, cl4_docroot modules need to be removed.
 2. Delete the relevant section from .git/config.
 3. Run `git rm --cached html/cl4/ && git rm --cached modules/cl4 && git rm --cached modules/cl4base`
 4. Delete the folders: `rm -rf html/cl4/ && rm -rf modules/cl4/ && rm -rf modules/cl4base/`
-4. Commit the now untracked submodule files.
+5. Commit the now untracked submodule files.
+6. Remove the modules from `bootstrap.php`.
+7. Replace these 2 lines in `html/index.php`
+```php
+// set a path for xm which will be used on our extension of Kohana so we can use the xm exception handler
+define('XM_PATH', realpath(MODPATH . 'xm') . DIRECTORY_SEPARATOR);
+```
+8. Change `CL4_PATH` to `XM_PATH` in `application/classes/Kohana.php`.
 
 ### Database
 ```sql
