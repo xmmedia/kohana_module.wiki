@@ -34,6 +34,9 @@ INSERT INTO `permission` VALUES (NULL, 'user_admin/group/privileged', 'User Admi
 -- also make sure that the sys admin & admin groups are IDs 1 & 2
 INSERT INTO `group_permission` VALUES(NULL, 1, [???]);
 INSERT INTO `group_permission` VALUES(NULL, 2, [???]);
+-- Add some keys
+ALTER TABLE `group` ADD INDEX `name` (`name`);
+ALTER TABLE `group` ADD INDEX `name_privileged` (`name`, `privileged`);
 ```
 
 ### CSS
