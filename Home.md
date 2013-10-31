@@ -1,6 +1,6 @@
 # XM Kohana Module
 
-[Removing CL4 & Updates XM](/xmmedia/kohana_module/wiki/Removing-CL4-&-Updates-XM)
+[Removing CL4 & Updating XM](/xmmedia/kohana_module/wiki/Removing-CL4-&-Updating-XM)
 
 ### Templates & Sample Code
 
