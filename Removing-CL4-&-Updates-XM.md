@@ -28,7 +28,7 @@ UPDATE `permission` SET `permission` = REPLACE(`permission`, 'cl4admin', 'xm_db_
 
 The following is are a couple db updates that are also included in the latest version of the the XM library:
 ```sql
-ALTER TABLE  `group` ADD  `privileged` TINYINT( 1 ) UNSIGNED NOT NULL;
+ALTER TABLE `group` ADD `privileged` TINYINT( 1 ) UNSIGNED NOT NULL;
 INSERT INTO `permission` VALUES (NULL, 'user_admin/group/privileged', 'User Admin - Access to Privileged Groups', 'Allows the user to add and remove privileged groups from a user or change the permissions on the groups.');
 -- add the permission to the sys admin & admin groups, but will need to set the perm ID from the previous query
 -- also make sure that the sys admin & admin groups are IDs 1 & 2
