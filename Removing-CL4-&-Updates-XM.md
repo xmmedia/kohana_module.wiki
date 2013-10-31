@@ -56,6 +56,7 @@ Note that Beanstalk deployments don't automatically delete these folders.
 In most cases, replacing cl4 with xm works, but it's recommended to check for the following special cases first:
 - `cl4admin` changes to `xm_db_admin`.
 - `CL4::` changes to `XM::`
+- Rename any config files that start with cl4, to xm_, such as `cl4login.php` to `xm_login.php` and `cl4admin.php` to `xm_db_admin.php`
 
 ### Other
 - In `html/humans.txt`, change the PHP line to: `PHP, Kohana, XM Kohana Module`
