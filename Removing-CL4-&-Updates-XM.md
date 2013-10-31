@@ -27,13 +27,15 @@ UPDATE `permission` SET `permission` = REPLACE(`permission`, 'cl4admin', 'xm_db_
 ```
 
 ### CSS
-1. Change all cl4 imports and mixins (a find/replace will probably work).
+1. Change all cl4 imports and mixins (a find/replace will probably work). In most cases, cl4 changes to xm (although there are like yo be few of these).
 2. Copy the compass scripts from the template site.
+3. Remove this like from the config.rb: `add_import_path "html/cl4/css/sass"`
 3. Remove the the cl4 folders and sprite images inside the images dir.
 4. Update the `_private_nav.scss` from the template—may need to re-add the additional menus to lists/items.
 5. Run the `compass_create.sh` and then `compass_compile.sh` scripts or use codekit to do the compilation.
 
 ### JavaScript
+In most cases, cl4 can be replaced with xm.
 1. In `html/js/private.js` and possibly `html/js/public.js`, change the codekit prepends for cl4 to xm.
 2. Manually compile both files in codekit.
 3. The variable `cl4_in_debug` has changed to `in_debug` in the default views.
@@ -54,3 +56,7 @@ Note that Beanstalk deployments don't automatically delete these folders.
 In most cases, replacing cl4 with xm works, but it's recommended to check for the following special cases first:
 - `cl4admin` changes to `xm_db_admin`.
 - `CL4::` changes to `XM::`
+
+### Other
+- In `html/humans.txt`, change the PHP line to: `PHP, Kohana, XM Kohana Module`
+- Do a search for all instances of cl4. It may work to do a find/replace, but there's a good chance it will also cause problems and will need to reviewed closely.
