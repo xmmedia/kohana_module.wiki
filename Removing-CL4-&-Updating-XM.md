@@ -70,7 +70,7 @@ In most cases, replacing cl4 with xm works, but it's recommended to check for th
 - `cl4admin` changes to `xm_db_admin`.
 - `CL4::` changes to `XM::`
 - Rename any config files that start with cl4, to xm_, such as `cl4login.php` to `xm_login.php` and `cl4admin.php` to `xm_db_admin.php`
-- Removed `save_and_mail()` from `Model_Contact`. Instead use the [contact action template](https://github.com/xmmedia/kohana_module/wiki/Contact-Action-Template).
+- Removed `save_and_mail()` from `Model_Contact`. Instead use the [contact action template](/xmmedia/kohana_module/wiki/Contact-Action-Template).
 
 ### Other
 - In `html/humans.txt`, change the PHP line to: `PHP, Kohana, XM Kohana Module`
