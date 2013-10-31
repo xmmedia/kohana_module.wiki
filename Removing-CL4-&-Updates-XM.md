@@ -26,16 +26,6 @@ define('XM_PATH', realpath(MODPATH . 'xm') . DIRECTORY_SEPARATOR);
 UPDATE `permission` SET `permission` = REPLACE(`permission`, 'cl4admin', 'xm_db_admin');
 ```
 
-The following is are a couple db updates that are also included in the latest version of the the XM library:
-```sql
-ALTER TABLE  `group` ADD  `privileged` TINYINT( 1 ) UNSIGNED NOT NULL;
-INSERT INTO `permission` VALUES (NULL, 'user_admin/group/privileged', 'User Admin - Access to Privileged Groups', 'Allows the user to add and remove privileged groups from a user or change the permissions on the groups.');
--- add the permission to the sys admin & admin groups, but will need to set the perm ID from the previous query
--- also make sure that the sys admin & admin groups are IDs 1 & 2
-INSERT INTO `group_permission` VALUES(NULL, 1, [???]);
-INSERT INTO `group_permission` VALUES(NULL, 2, [???]);
-```
-
 ### CSS
 1. Change all cl4 imports and mixins (a find/replace will probably work). In most cases, cl4 changes to xm (although there are like yo be few of these).
 2. Copy the compass scripts from the template site.
