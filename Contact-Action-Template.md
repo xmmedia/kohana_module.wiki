@@ -1,5 +1,3 @@
-# Contact Form Action Template
-
 Template action to display and process a contact form.
 
 Includes `thankyou=1` query parameter to help tracking in Google Analytics.
