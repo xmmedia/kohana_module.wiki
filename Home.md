@@ -6,4 +6,4 @@
 
 * [Contact Action Template](/xmmedia/kohana_module/wiki/Contact-Action-Template)
 * [Model ORM Help](/xmmedia/kohana_module/wiki/Model-ORM-Help)
-* [ORM Serialized Column](/xmmedia/kohana_module/wiki/ORM-Serialized-Column)
+* [ORM/Model Serialized Column](/xmmedia/kohana_module/wiki/ORM-Model-Serialized-Column)
