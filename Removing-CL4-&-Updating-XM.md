@@ -69,7 +69,7 @@ Note that Beanstalk deployments don't automatically delete these folders.
 In most cases, replacing cl4 with xm works, but it's recommended to check for the following special cases first:
 - `cl4admin` changes to `xm_db_admin`.
 - `CL4::` changes to `XM::`
-- `CL4File::` changes to `XMFile::`
+- `CL4File::` changes to `XMFile::` and `new CL4File` to `new XMFile`
 - Rename any config files that start with cl4, to xm_, such as `cl4login.php` to `xm_login.php` and `cl4admin.php` to `xm_db_admin.php`
 - Removed `save_and_mail()` from `Model_Contact`. Instead use the [contact action template](/xmmedia/kohana_module/wiki/Contact-Action-Template).
 
