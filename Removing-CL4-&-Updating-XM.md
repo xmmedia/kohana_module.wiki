@@ -47,6 +47,7 @@ ALTER TABLE `group` ADD INDEX `name_privileged` (`name`, `privileged`);
 3. Remove the the cl4 folders and sprite images inside the images dir.
 4. Update the `_private_nav.scss` from the template—may need to re-add the additional menus to lists/items.
 5. Run the `compass_create.sh` and then `compass_compile.sh` scripts or use codekit to do the compilation.
+6. If you've fully updated the CSS, also replace any `@extend .clearfix;` with `@extend %clearfix;`
 
 ### JavaScript
 In most cases, cl4 can be replaced with xm.
