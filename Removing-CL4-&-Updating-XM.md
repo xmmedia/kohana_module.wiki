@@ -38,6 +38,17 @@ INSERT INTO `group_permission` VALUES(NULL, 2, [???]);
 -- Add some keys
 ALTER TABLE `group` ADD INDEX `name` (`name`);
 ALTER TABLE `group` ADD INDEX `name_privileged` (`name`, `privileged`);
+
+-- remove the user.reset_token field and replace with user_reset
+ALTER TABLE `user` DROP `reset_token`;
+CREATE TABLE `user_reset` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `user_id` int(10) unsigned NOT NULL,
+  `token` char(32) COLLATE utf8_unicode_ci NOT NULL,
+  `datetime` datetime NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `user_id` (`user_id`,`token`)
+) ENGINE=MyISAM  DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 ```
 
 ### CSS
