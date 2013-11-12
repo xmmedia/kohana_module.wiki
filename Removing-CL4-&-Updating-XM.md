@@ -64,6 +64,7 @@ CREATE TABLE `user_reset` (
 
 ### JavaScript
 In most cases, cl4 can be replaced with xm.
+
 1. In `html/js/private.js` and possibly `html/js/public.js`, change the codekit prepends for cl4 to xm.
 2. Manually compile both files in codekit.
 3. The variable `cl4_in_debug` has changed to `in_debug` in the default views.
