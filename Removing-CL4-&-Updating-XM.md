@@ -67,6 +67,7 @@ In most cases, cl4 can be replaced with xm.
 1. In `html/js/private.js` and possibly `html/js/public.js`, change the codekit prepends for cl4 to xm.
 2. Manually compile both files in codekit.
 3. The variable `cl4_in_debug` has changed to `in_debug` in the default views.
+4. Copy over modernizr checking to see if any additional features have been included/added.
 
 ### Views
 Some of the views have been reorganized.
