@@ -61,6 +61,7 @@ CREATE TABLE `user_reset` (
 4. Update the `_login.scss` and `_private_nav.scss` from the template—may need to re-add the additional menus to lists/items.
 5. Run the `compass_create.sh` and then `compass_compile.sh` scripts or use codekit to do the compilation.
 6. If you've fully updated the CSS, also replace any `@extend .clearfix;` with `@extend %clearfix;`
+7. The `add_nbsp` option has been removed from `Form::checkboxes()` and `Form::radios()`. This may require adding additional CSS to get the checkboxes to aline properly.
 
 ### JavaScript
 In most cases, cl4 can be replaced with xm.
