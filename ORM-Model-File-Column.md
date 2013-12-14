@@ -11,7 +11,7 @@
 			),
 ```
 
-==== Allowed Types using Extensions ====
+### Allowed Types using Extensions
 
 ```php
 			'field_options' => array(
@@ -26,7 +26,7 @@
 			),
 ```
 
-==== Alternate Filename Display ====
+### Alternate Filename Display
 
 ```php
 			'field_options' => array(
