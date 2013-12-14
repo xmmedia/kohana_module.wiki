@@ -6,7 +6,6 @@
 					'destination_folder' => UPLOAD_ROOT_GALLERY,
 					'name_change_method' => 'id',
 					'allowed_types' => array('image/pjpeg', 'image/jpeg'),
-					'model_name' => 'Gallery_Photo',
 				),
 			),
 ```
@@ -21,7 +20,6 @@
 					'name_change_method' => 'id',
 					'ext_check_only' => TRUE,
 					'allowed_extensions' => array('pdf'),
-					'model_name' => 'Gallery_Photo',
 				),
 			),
 ```
@@ -37,7 +35,6 @@
 					'alternate_filename_display' => 'Download',
 					'ext_check_only' => TRUE,
 					'allowed_extensions' => array('pdf'),
-					'model_name' => 'Gallery_Photo',
 				),
 			),
 ```
