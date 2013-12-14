@@ -1,4 +1,4 @@
-## Allowed Types using Mimes
+### Allowed Types using Mimes
 
 ```php
 			'field_options' => array(
