@@ -1,11 +1,6 @@
-====== Kohana ======
+## Allowed Types using Mimes
 
-===== Model/ORM File Column =====
-
-==== Allowed Types using Mimes ====
-
-
-<code php>
+```php
 			'field_options' => array(
 				'file_options' => array(
 					'destination_folder' => UPLOAD_ROOT_GALLERY,
@@ -14,11 +9,11 @@
 					'model_name' => 'Gallery_Photo',
 				),
 			),
-</code>
+```
 
 ==== Allowed Types using Extensions ====
 
-<code php>
+```php
 			'field_options' => array(
 				'file_options' => array(
 					'add_sts_path' => TRUE,
@@ -29,11 +24,11 @@
 					'model_name' => 'Gallery_Photo',
 				),
 			),
-</code>
+```
 
 ==== Alternate Filename Display ====
 
-<code php>
+```php
 			'field_options' => array(
 				'file_options' => array(
 					'destination_folder' => UPLOAD_ROOT_GALLERY,
@@ -45,4 +40,4 @@
 					'model_name' => 'Gallery_Photo',
 				),
 			),
-</code>
+```
