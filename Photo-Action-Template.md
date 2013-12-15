@@ -1,4 +1,4 @@
-### Action to Generate Scale Image
+**Action to Generate Scale Image**
 
 Also includes functionality to only generate a resized image if the original is larger than the size wanted.
 
