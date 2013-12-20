@@ -37,3 +37,5 @@
 				),
 			),
 ```
+
+If the model name is 2 or more words, then you'll need to add `'model_name' => 'Supplier_Logo',`
