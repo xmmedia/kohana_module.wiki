@@ -3,6 +3,7 @@ Template action to display and process a contact form.
 Includes `thankyou=1` query parameter to help tracking in Google Analytics.
 
 ```php
+<?php
 	/**
 	 * Displays and processes the contact form.
 	 *
