@@ -16,6 +16,7 @@ The cl4, cl4base, cl4_docroot modules need to be removed.
 6. Remove the modules from `bootstrap.php`.
 7. Replace these 2 lines in `html/index.php`
 ```php
+<?php
 // set a path for xm which will be used on our extension of Kohana so we can use the xm exception handler
 define('XM_PATH', realpath(MODPATH . 'xm') . DIRECTORY_SEPARATOR);
 ```
