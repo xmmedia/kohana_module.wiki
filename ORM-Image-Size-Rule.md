@@ -1,6 +1,7 @@
 Rule to testing the image size.
 
 ```php
+<?php
 	/**
 	 * Checks the image size.
 	 * Must either be the exact size or small than the max height and width.
