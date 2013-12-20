@@ -39,3 +39,5 @@
 ```
 
 If the model name is 2 or more words, then you'll need to add `'model_name' => 'Supplier_Logo',`
+
+To change the original filename column, add `'original_filename_column' => 'new_col_name',`
