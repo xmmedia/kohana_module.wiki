@@ -1,6 +1,7 @@
 ### Allowed Types using Mimes
 
 ```php
+<?php
 			'field_options' => array(
 				'file_options' => array(
 					'destination_folder' => UPLOAD_ROOT_GALLERY,
@@ -13,6 +14,7 @@
 ### Allowed Types using Extensions
 
 ```php
+<?php
 			'field_options' => array(
 				'file_options' => array(
 					'destination_folder' => UPLOAD_ROOT_GALLERY,
@@ -26,6 +28,7 @@
 ### Alternate Filename Display
 
 ```php
+<?php
 			'field_options' => array(
 				'file_options' => array(
 					'destination_folder' => UPLOAD_ROOT_GALLERY,
