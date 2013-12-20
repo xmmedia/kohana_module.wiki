@@ -15,7 +15,6 @@
 ```php
 			'field_options' => array(
 				'file_options' => array(
-					'add_sts_path' => TRUE,
 					'destination_folder' => UPLOAD_ROOT_GALLERY,
 					'name_change_method' => 'id',
 					'ext_check_only' => TRUE,
