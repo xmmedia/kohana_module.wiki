@@ -6,6 +6,7 @@ Here are a bunch of methods to make debugging in PHP easier:
 echo Debug::vars($var);
 <?php echo Debug::vars($var); ?>
 
+<?php
 // logs a string to a the default log file
 // all of the following will include the "DEBUG" prefix
 Kohana::$log->add(Kohana_Log::DEBUG, '')->write();
