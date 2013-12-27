@@ -26,7 +26,7 @@ Includes `thankyou=1` query parameter to help tracking in Google Analytics.
 						->save();
 
 					$mail = new Mail();
-					$mail->AddAddress('rod@thompsonvacsales.com', 'Rod Thompson');
+					$mail->AddAddress('email@example.com', 'Person Name');
 					$mail->Subject = 'Contact Us Submission - ' . date('Y-m-d H:m');
 					$mail->IsHTML(TRUE);
 					if ( ! empty($contact->email) && Valid::email($contact->email)) $mail->AddReplyTo($contact->email, $contact->name);
@@ -50,7 +50,7 @@ Includes `thankyou=1` query parameter to help tracking in Google Analytics.
 
 		$contact->set_mode('add');
 
-		$this->template->page_title = 'Contact Us' . $this->page_title_append;
+		$this->template->page_title = 'Contact Us - ' . $this->page_title_append;
 		$this->template->body_html = View::factory('pages/contact')
 			->set('message', Message::display())
 			->bind('contact', $contact);
