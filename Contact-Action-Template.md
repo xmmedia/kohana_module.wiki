@@ -54,5 +54,5 @@ Includes `thankyou=1` query parameter to help tracking in Google Analytics.
 		$this->template->body_html = View::factory('pages/contact')
 			->set('message', Message::display())
 			->bind('contact', $contact);
-	} // function action_contact
+	}
 ```
