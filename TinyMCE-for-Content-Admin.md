@@ -133,7 +133,7 @@ Add [MoxieManager](http://moxiemanager.com/). (MoxieManager is a paid plugin for
 require_once('../../../../../application/init.php');
 
 // change the following config options to (these are located throughout the config file)
-$moxieManagerConfig['filesystem.rootpath'] = 'Uploads=../../../../uploads/images;Default Images=../../../../images';
+$moxieManagerConfig['filesystem.rootpath'] = 'Uploads=../../../../uploads/images;PDFs=../../../../uploads/pdfs;Default Images=../../../../images';
 $moxieManagerConfig['authenticator.login_page'] = '/login';
 $moxieManagerConfig['filesystem.local.wwwroot'] = MOXIEMANAGER_FILESYSTEM_LOCAL_WWWROOT;
 ```
