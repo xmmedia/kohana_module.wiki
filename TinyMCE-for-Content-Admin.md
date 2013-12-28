@@ -138,6 +138,8 @@ $moxieManagerConfig['authenticator.login_page'] = '/login';
 $moxieManagerConfig['filesystem.local.wwwroot'] = MOXIEMANAGER_FILESYSTEM_LOCAL_WWWROOT;
 ```
 
+Create the following folders (where uses will be able to upload files). You may also want move some images and/or PDFs into these folders so users will immediately have access to them. They may also need their permissions reset (such as by using `reset_permissions.sh`).
+
 Change the default login redirect in `application/config/auth.php`:
 ```php
 <?php
