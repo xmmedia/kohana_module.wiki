@@ -35,3 +35,13 @@ class Auth_ORM extends XM_Auth {
 	}
 }
 ```
+
+Add the following to `application/classes/Controller/Public.php` to add the content admin CSS & JS for users that have the necessary permissions. Also make sure the content admin CSS is added before the public CSS. This may need to modified if you're adding other CSS or JS.
+```php
+<?php
+			$this->add_style('public', 'css/public.css', NULL, array('content_public'), TRUE);
+ 
+			if (Auth::instance()->logged_in() && Auth::instance()->allowed('content_admin')) {
+				$this->add_style('content_public', 'xm/css/content_public.css', 'screen')
+					->add_script('content_public', 'xm/js/content_public.js');
+			}
