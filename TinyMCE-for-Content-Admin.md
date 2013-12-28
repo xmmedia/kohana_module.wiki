@@ -73,6 +73,23 @@ Add a constant for use in the MoxieManager config with the path to the docroot d
 define('MOXIEMANAGER_FILESYSTEM_LOCAL_WWWROOT', '/path/to/html');
 ```
 
+Add `html/css/tinymce_content.css` by creating the `html/css/scss/tinymce_content.scss` with something similar to the following. This will be loaded within the TinyMCE editor to control the formatting of the editing box. You'll probably want to copy in some of the CSS used for the content areas of the website.
+```scss
+@import "compass", "_vars", "_media", "_xm_mixins", "_xm_helpers", "_clearfix";
+
+@import "_tinymce";
+
+/** css for inside tinymce **/
+.tinymce_content {
+	width: $min_width; /* somewhere around 750px; */
+	min-width: $min_width;
+	padding-left: 1em;
+	padding-right: 1em;
+	margin-top: 0;
+	padding-top: 0;
+}
+```
+
 Change the default login redirect in `application/config/auth.php`:
 ```php
 <?php
