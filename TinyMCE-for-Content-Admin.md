@@ -1,4 +1,4 @@
-The following are the instructions for setting up TinyMCE and MoxieManager for use with the Content Admin.
+The following are the instructions for setting up [TinyMCE](http://www.tinymce.com/) and [MoxieManager](http://www.moxiemanager.com/) for use with the Content Admin.
 
 **Note** All of this is based on the default XM Template and may require tweaking depending on the site's setup.
 
@@ -66,3 +66,20 @@ class Controller_XMAdmin extends Controller_XM_XMAdmin {
 	}
 }
 ```
+
+Add a constant for use in the MoxieManager config with the path to the docroot dir. It's best to put this in the init files (in `application/config/inits/`) as this maybe different on different servers. You'll also need to update the currently setup `init.php` file.
+```php
+<?php
+define('MOXIEMANAGER_FILESYSTEM_LOCAL_WWWROOT', '/path/to/html');
+```
+
+Change the default login redirect in `application/config/auth.php`:
+```php
+<?php
+'default_login_redirect' => 'content_admin',
+```
+
+To move a section of content to content admin:
+1. Add an item to the "Content - Page" table in the DB Admin for the page that the content will be on.
+2. Add an item to the "Content" table in the DB Admin for the record. The `code` field must be unique and will be used to retrieve the content.
+3. Replace the content with `<?php echo Content::display('content_code'); ?>`
