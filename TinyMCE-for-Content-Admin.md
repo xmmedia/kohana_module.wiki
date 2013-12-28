@@ -90,6 +90,42 @@ Add `html/css/tinymce_content.css` by creating the `html/css/scss/tinymce_conten
 }
 ```
 
+Add the TinyMCE config file in `html/js/tinymce_config.js` and make sure it's minified into `html/js/tinymce_config.min.js`. Here's the default config. The main feature may need to be changed is the width of the edit box (currently 760px).
+```js
+// the TinyMCE config
+
+// some pre config
+// can't use an object for some reason (haven't determined why)
+window.tinymce.baseURL = '/js/tinymce';
+window.tinymce.suffix = '.min';
+
+$(function() {
+	$('textarea.tinymce').tinymce({
+		// theme : "modern",
+		plugins : [
+			"advlist autolink lists link image charmap print hr",
+			"searchreplace wordcount visualblocks visualchars code fullscreen",
+			"media nonbreaking table contextmenu",
+			"paste textcolor moxiemanager"
+		],
+
+		toolbar1 : "bold italic | alignleft aligncenter alignright | formatselect | table | removeformat | charmap | print fullscreen | spellchecker | visualchars visualblocks nonbreaking",
+		toolbar2 : "cut copy paste | searchreplace | undo redo | bullist numlist | link unlink image insertfile media code | forecolor backcolor",
+
+		relative_urls : false,
+		image_advtab: true,
+
+		content_css : "/css/base.css,/css/public.css,/css/tinymce_content.css",
+		body_class : "tinymce_content",
+
+		height : 400,
+		width : 760
+	});
+});
+```
+
+[Download the latest version of TinyMCE](http://www.tinymce.com/download/download.php) (last tested with 4.0.12) and put the `tinymce` folder inside `html/js`. (The tinymce folder can be found at `tinymce/js/tinymce` in the TinyMCE archive.)
+
 Change the default login redirect in `application/config/auth.php`:
 ```php
 <?php
