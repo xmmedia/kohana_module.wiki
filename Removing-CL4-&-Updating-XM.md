@@ -71,6 +71,15 @@ In most cases, cl4 can be replaced with xm.
 2. Manually compile both files in codekit.
 3. The variable `cl4_in_debug` has changed to `in_debug` in the default views.
 4. Copy over modernizr checking to see if any additional features have been included/added.
+5. If jQuery UI is not used on the public pages, add the following to `Controller_Public`:
+```php
+<?php
+		// remove jQuery UI if it exists since we typically don't need it for public sites
+		if ($this->auto_render && isset($this->scripts['jquery_ui'])) {
+			unset($this->scripts['jquery_ui']);
+		}
+```
+Also, remove the jQuery UI import in `base.scss` and move it to `private.scss`. In `css/scss/_vars.scss` you'll also need to add `$jquery_ui_images: "//ajax.googleapis.com/ajax/libs/jqueryui/1.10.3/themes/pepper-grinder/images/";`.
 
 ### Views
 Some of the views have been reorganized.
