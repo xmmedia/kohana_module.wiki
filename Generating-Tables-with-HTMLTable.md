@@ -29,3 +29,4 @@ foreach ($records as $record) {
 $html = $table->get_html();
 // or
 echo $table;
+```
