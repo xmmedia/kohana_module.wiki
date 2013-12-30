@@ -11,4 +11,5 @@
 * [Photo Action Template](/xmmedia/kohana_module/wiki/Photo-Action-Template)
 * [ORM Image Size Rule](/xmmedia/kohana_module/wiki/ORM-Image-Size-Rule)
 * [TinyMCE for Content Admin](/xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin)
+* [Generating Tables](/xmmedia/kohana_module/wiki/HTMLTable)
 * [Debug](/xmmedia/kohana_module/wiki/Debug)
