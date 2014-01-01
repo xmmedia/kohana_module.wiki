@@ -12,4 +12,5 @@
 * [ORM Image Size Rule](/xmmedia/kohana_module/wiki/ORM-Image-Size-Rule)
 * [TinyMCE for Content Admin](/xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin)
 * [Generating Tables](/xmmedia/kohana_module/wiki/HTMLTable)
+* [Navigation](/xmmedia/kohana_module/wiki/Navigation)
 * [Debug](/xmmedia/kohana_module/wiki/Debug)
