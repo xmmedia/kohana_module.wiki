@@ -84,7 +84,7 @@ Also, remove the jQuery UI import in `base.scss` and move it to `private.scss`. 
 ### Views
 Some of the views have been reorganized.
 * Views have been changed from `cl4/cl4[name]` to `xm/[name]`, so `cl4/cl4account` to `xm/account`, `cl4/cl4admin` to `xm/db_admin`, and `cl4/cl4login` to `xm/login`.
-* Update the header file from the xm module.
+* The `base/header.php` file has been mostly replaced with the `Nav` class. Any additional admin nav items will need moved to `application/config/nav.php` (although the header will continue to work without these changes). Documentation can be found here: https://github.com/xmmedia/kohana_module/wiki/Navigation
 
 ### Server
 When updating the server, delete the following folders:
