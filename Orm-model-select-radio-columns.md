@@ -2,6 +2,7 @@ Here are the different ways to generate a select or radios.
 
 ### Source: Array
 
+```php
 <?php
 			'field_options' => array(
 				'source' => array(
@@ -12,3 +13,4 @@ Here are the different ways to generate a select or radios.
 					),
 				),
 			),
+```
