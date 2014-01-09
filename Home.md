@@ -8,6 +8,7 @@
 * [Model ORM Help](/xmmedia/kohana_module/wiki/Model-ORM-Help)
 * [ORM/Model Serialized Column](/xmmedia/kohana_module/wiki/ORM-Model-Serialized-Column)
 * [ORM/Model File Column](/xmmedia/kohana_module/wiki/ORM-Model-File-Column)
+* [ORM/Model Select/Radio Columns](/xmmedia/kohana_module/wiki/ORM-Model-Select-Radio-Columns)
 * [Photo Action Template](/xmmedia/kohana_module/wiki/Photo-Action-Template)
 * [ORM Image Size Rule](/xmmedia/kohana_module/wiki/ORM-Image-Size-Rule)
 * [TinyMCE for Content Admin](/xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin)
