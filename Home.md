@@ -16,3 +16,4 @@
 * [Navigation](/xmmedia/kohana_module/wiki/Navigation)
 * [Debug](/xmmedia/kohana_module/wiki/Debug)
 * [Compass](/xmmedia/kohana_module/wiki/Compass)
+* [Full Update Script](/xmmedia/kohana_module/wiki/Full-Update-Script)
