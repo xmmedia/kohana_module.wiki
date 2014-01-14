@@ -15,3 +15,4 @@
 * [Generating Tables](/xmmedia/kohana_module/wiki/HTMLTable)
 * [Navigation](/xmmedia/kohana_module/wiki/Navigation)
 * [Debug](/xmmedia/kohana_module/wiki/Debug)
+* [Compass](/xmmedia/kohana_module/wiki/Compass)
