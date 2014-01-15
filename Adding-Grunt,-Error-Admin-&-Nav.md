@@ -6,7 +6,7 @@ We've recently added 3 new pieces to the xm module:
 
 We also remove jQuery UI from the public pages.
 
-## Grunt
+### Grunt
 
 To add grunt, you need to do the following.
 
@@ -22,7 +22,7 @@ The run `grunt` to compile all the files. Watch for errors.
 
 To automatically compile CSS & JS files while working on the site, just run `grunt watch` from the root of the site.
 
-## Error Admin
+### Error Admin
 
 To setup the error admin, first create the 2 tables and add the permission:
 
