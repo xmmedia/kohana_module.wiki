@@ -73,6 +73,8 @@ Add a cron job for every 2 hours to parse the errors:
 
 `0 */2 * * * cd /path/to/site && ./minion error:log:parse:all`
 
+Add `error_admin admin` to the list of nav items in `_private_nav.scss`.
+
 ### Nav
 
 A new system has been added to the xm module to generate the navigation within the private pages. It uses config files instead of putting HTML and if statements directly in a view. It has been implement in `views/base/header.php`.
