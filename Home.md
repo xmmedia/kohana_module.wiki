@@ -2,7 +2,7 @@
 
 [Removing CL4 & Updating XM](/xmmedia/kohana_module/wiki/Removing-CL4-&-Updating-XM)
 
-[Adding Grunt & Error Admin](/xmmedia/kohana_module/wiki/Adding-Grunt-&-Error-Admin)
+[Adding Grunt, Error Admin & Nav](/xmmedia/kohana_module/wiki/Adding-Grunt,-Error-Admin-&-Nav)
 
 ### Templates & Sample Code
 
