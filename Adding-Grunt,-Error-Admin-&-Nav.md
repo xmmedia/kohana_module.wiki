@@ -22,6 +22,8 @@ The run `grunt` to compile all the files. Watch for errors.
 
 To automatically compile CSS & JS files while working on the site, just run `grunt watch` from the root of the site.
 
+Delete the compass scripts: `compass_compile.sh`, `compass_watch.sh`, `compass_create.sh`. Copy in `link_icons.sh` from the template. (Delete the `update.sh` script as well.)
+
 ### Error Admin
 
 To setup the error admin, first create the 2 tables and add the permission:
@@ -61,4 +63,34 @@ CREATE TABLE `error_log` (
 -- you may need to adjust the permission ID
 INSERT INTO `permission` VALUES (30, 'error_admin', 'Error Admin', 'Gives full access to the Error Admin.');
 INSERT INTO `group_permission` VALUES (NULL, 1, 30);
+```
+
+Copy in the `minion` script from the root of the template.
+
+Add a cron job for every 2 hours to parse the errors:
+
+`0 */2 * * * cd /path/to/site && ./minion error:log:parse:all`
+
+### Nav
+
+A new system has been added to the xm module to generate the navigation within the private pages. It uses config files instead of putting HTML and if statements directly in a view. It has been implement in `views/base/header.php`.
+
+Basically all additions to the navigation in the sites `header.php` need to be moved to `applocation/config/nav.php` and then delete `header.php`. See the documentation in the config file here: https://github.com/xmmedia/kohana_module/blob/kohana_v3.3/master/config/nav.php
+
+### jQuery UI
+
+jQuery UI has been removed from the public JS & CSS. Instead, it has only been included in the private CSS & JS. Only make this change if jQuery UI is not used on the public pages of the site. Changes:
+
+* The `@import` has been moved from `base.scss` to `private.scss`
+* The jQuery UI script "include" is unset within `Controller_Public` with the following:
+```php
+<?php
+	public function before() {
+		parent::before();
+
+		// remove jQuery UI if it exists since we typically don't need it for public sites
+		if ($this->auto_render && isset($this->scripts['jquery_ui'])) {
+			unset($this->scripts['jquery_ui']);
+		}
+	}
 ```
