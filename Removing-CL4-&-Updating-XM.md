@@ -4,6 +4,9 @@ These changes have all been completed on the [XM Template](https://github.com/xm
 
 Here are instructions and changes that need to be made to update to Kohana 3.3.1:
 
+### Additional Changes
+Additional changes are included on the [Adding Grunt, Error Admin & Nav](https://github.com/xmmedia/kohana_module/wiki/Adding-Grunt,-Error-Admin-&-Nav) page.
+
 ### Submodules
 
 The cl4, cl4base, cl4_docroot modules need to be removed.
