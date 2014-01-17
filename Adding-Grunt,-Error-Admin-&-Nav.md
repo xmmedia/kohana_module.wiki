@@ -67,7 +67,7 @@ INSERT INTO `permission` VALUES (30, 'error_admin', 'Error Admin', 'Gives full a
 INSERT INTO `group_permission` VALUES (NULL, 1, 30);
 ```
 
-Copy in the `minion` script from the root of the template.
+Copy in the `minion` and `miniond` scripts from the root of the template.
 
 Add a cron job for every 2 hours to parse the errors:
 
