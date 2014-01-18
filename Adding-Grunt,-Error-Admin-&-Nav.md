@@ -24,7 +24,7 @@ The run `grunt` to compile all the files. Watch for errors.
 
 To automatically compile CSS & JS files while working on the site, just run `grunt watch` from the root of the site.
 
-Delete the compass scripts: `compass_compile.sh`, `compass_watch.sh`, `compass_create.sh`. Copy in `link_icons.sh` from the template. (Delete the `update.sh` script as well.)
+Delete the compass scripts: `compass_compile.sh`, `compass_watch.sh`, `compass_create.sh` and config `config.rb`. Copy in `link_icons.sh` from the template. (Delete the `update.sh` script as well.)
 
 ### Error Admin
 
