@@ -98,6 +98,10 @@ Add the TinyMCE config file in `html/js/tinymce_config.js` and make sure it's mi
 // can't use an object for some reason (haven't determined why)
 window.tinymce.baseURL = '/js/tinymce';
 window.tinymce.suffix = '.min';
+// custom, not part of importcss or tinymce
+window.tinymce.importcss_allowed_selectors = {
+	'img.left' : 'Left Aligned Image'
+};
 
 $(function() {
 	$('textarea.tinymce').tinymce({
@@ -106,7 +110,7 @@ $(function() {
 			"advlist autolink lists link image charmap print hr",
 			"searchreplace wordcount visualblocks visualchars code fullscreen",
 			"media nonbreaking table contextmenu",
-			"paste textcolor moxiemanager"
+			"paste textcolor moxiemanager importcss"
 		],
 
 		toolbar1 : "bold italic | alignleft aligncenter alignright | formatselect | table | removeformat | charmap | print fullscreen | spellchecker | visualchars visualblocks nonbreaking",
@@ -117,6 +121,25 @@ $(function() {
 
 		content_css : "/css/base.css,/css/public.css,/css/tinymce_content.css",
 		body_class : "tinymce_content",
+
+		importcss_append: true,
+		importcss_file_filter : 'css/public.css',
+		// importcss_selector_filter: '.tmce_',
+		importcss_groups: [{ title : 'Custom Styles' }],
+		// checks to see if the selector is in the list of allowed selectors
+		// if it is, it will set the title to the name from the list
+		importcss_selector_converter: function(selector) {
+			if ( ! window.tinymce.importcss_allowed_selectors[selector]) {
+				return false;
+			}
+
+			var format = this.convertSelectorToFormat(selector);
+
+			// set the custom title from the allowed selectors object/array
+			format.title = window.tinymce.importcss_allowed_selectors[selector];
+
+			return format;
+		},
 
 		height : 400,
 		width : 760
