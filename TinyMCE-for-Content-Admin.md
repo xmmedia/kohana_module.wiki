@@ -124,6 +124,8 @@ $(function() {
 });
 ```
 
+Add this like to `Gruntfile.js` under `uglify`: `'html/js/tinymce_config.min.js' : 'html/js/tinymce_config.js'`
+
 [Download the latest version of TinyMCE](http://www.tinymce.com/download/download.php) (last tested with 4.0.12) and put the `tinymce` folder inside `html/js`. (The tinymce folder can be found at `tinymce/js/tinymce` in the TinyMCE archive.)
 
 Add [MoxieManager](http://moxiemanager.com/). (MoxieManager is a paid plugin for TinyMCE that makes working with images and files very easy, including the resizing and other changes to images.) Put the `moxiemanager` folder in `html/js/tinymce/plugins`. Then access the plugin folder in a web browser, ie, `http://www.exampl.com/js/tinymce/moxiemanager/`. On the Installation window, enter your license key and select "Session authenticator". In the "Session name" field, enter `tinymce_logged_in` and then click Install. This will display the default configuration. Change the following the config:
@@ -138,7 +140,7 @@ $moxieManagerConfig['authenticator.login_page'] = '/login';
 $moxieManagerConfig['filesystem.local.wwwroot'] = MOXIEMANAGER_FILESYSTEM_LOCAL_WWWROOT;
 ```
 
-Create the following folders (where uses will be able to upload files). You may also want move some images and/or PDFs into these folders so users will immediately have access to them. They may also need their permissions reset (such as by using `reset_permissions.sh`).
+Create the folders in the `filesystem.rootpath` config above (where uses will be able to upload files). You may also want move some images and/or PDFs into these folders so users will immediately have access to them. They may also need their permissions reset (such as by using `reset_permissions.sh`).
 
 Change the default login redirect in `application/config/auth.php`:
 ```php
