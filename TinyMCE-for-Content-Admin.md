@@ -146,7 +146,7 @@ Change the default login redirect in `application/config/auth.php`:
 'default_login_redirect' => 'content_admin',
 ```
 
-To move a section of content to content admin:
+### To move a section of content to content admin:
 
 1. Add an item to the "Content - Page" table in the DB Admin for the page that the content will be on.
 2. Add an item to the "Content" table in the DB Admin for the record. The `code` field must be unique and will be used to retrieve the content.
