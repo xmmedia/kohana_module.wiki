@@ -16,7 +16,7 @@
 * [TinyMCE for Content Admin](/xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin)
 * [Generating Tables](/xmmedia/kohana_module/wiki/HTMLTable)
 * [Navigation](/xmmedia/kohana_module/wiki/Navigation)
-* [Debug](/xmmedia/kohana_module/wiki/Debug)
+* [Debugging with Kohana](/xmmedia/kohana_module/wiki/Debugging-with-Kohana)
 * [Form Tag](/xmmedia/kohana_module/wiki/Form-Tag)
 
 ### Scripts
