@@ -6,7 +6,7 @@ Also includes functionality to only generate a resized image if the original is 
 
 ``` php
 <?php
-Route::set('gallery_photo', 'gallery/photo/<id>/<size>.jpg')
+Route::set('gallery_photo', 'gallery/photo/<id>/<size>(.<timestamp>).jpg')
 	->defaults(array(
 		'controller' => 'Gallery',
 		'action' => 'photo',
