@@ -94,6 +94,7 @@ When updating the server, delete the following folders:
 * `html/cl4`
 * `modules/cl4`
 * `modules/cl4base`
+
 Note that Beanstalk deployments don't automatically delete these folders.
 
 ### PHP
