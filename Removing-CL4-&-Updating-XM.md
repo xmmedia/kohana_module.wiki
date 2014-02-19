@@ -74,6 +74,7 @@ In most cases, cl4 can be replaced with xm.
 2. Manually compile both files in codekit.
 3. The variable `cl4_in_debug` has changed to `in_debug` in the default views.
 4. Copy over modernizr checking to see if any additional features have been included/added.
+4. Note: `jquery.outside.js` is no longer used so it can be removed.
 5. If jQuery UI is not used on the public pages, add the following to `Controller_Public`:
 ```php
 <?php
