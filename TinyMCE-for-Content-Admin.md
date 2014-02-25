@@ -98,10 +98,6 @@ Add the TinyMCE config file in `html/js/tinymce_config.js` and make sure it's mi
 // can't use an object for some reason (haven't determined why)
 window.tinymce.baseURL = '/js/tinymce';
 window.tinymce.suffix = '.min';
-// custom, not part of importcss or tinymce
-window.tinymce.importcss_allowed_selectors = {
-	'img.left' : 'Left Aligned Image'
-};
 
 $(function() {
 	$('textarea.tinymce').tinymce({
@@ -110,7 +106,7 @@ $(function() {
 			"advlist autolink lists link image charmap print hr",
 			"searchreplace wordcount visualblocks visualchars code fullscreen",
 			"media nonbreaking table contextmenu",
-			"paste textcolor moxiemanager importcss"
+			"paste textcolor moxiemanager"
 		],
 
 		toolbar1 : "bold italic | alignleft aligncenter alignright | formatselect | table | removeformat | charmap | print fullscreen | spellchecker | visualchars visualblocks nonbreaking",
@@ -122,24 +118,59 @@ $(function() {
 		content_css : "/css/base.css,/css/public.css,/css/tinymce_content.css",
 		body_class : "tinymce_content",
 
-		importcss_append: true,
-		importcss_file_filter : 'css/public.css',
-		// importcss_selector_filter: '.tmce_',
-		importcss_groups: [{ title : 'Custom Styles' }],
-		// checks to see if the selector is in the list of allowed selectors
-		// if it is, it will set the title to the name from the list
-		importcss_selector_converter: function(selector) {
-			if ( ! window.tinymce.importcss_allowed_selectors[selector]) {
-				return false;
+		// this is the default list of types in the Format > Formats menu plus a couple extras
+		// more info: http://www.tinymce.com/wiki.php/Configuration:style_formats
+		style_formats : [
+			{
+				title : "Headers",
+				items :  [
+					{ title : "Header 1", format : "h1" },
+					{ title : "Header 2", format : "h2" },
+					{ title : "Header 3", format : "h3" },
+					{ title : "Header 4", format : "h4" },
+					{ title : "Header 5", format : "h5" },
+					{ title : "Header 6", format : "h6" }
+				]
+			},
+			{
+				title : "Inline",
+				items : [
+					{ title : "Bold", icon : "bold", format : "bold" },
+					{ title : "Italic", icon : "italic", format : "italic" },
+					{ title : "Underline", icon : "underline", format : "underline" },
+					{ title : "Strikethrough", icon : "strikethrough", format : "strikethrough" },
+					{ title : "Superscript", icon : "superscript", format : "superscript" },
+					{ title : "Subscript", icon : "subscript", format : "subscript" },
+					{ title : "Code", icon : "code", format : "code" }
+				]
+			},
+			{
+				title : "Blocks",
+				items : [
+					{ title : "Paragraph", format : "p" },
+					{ title : "Blockquote", format : "blockquote" },
+					{ title : "Div", format : "div" },
+					{ title : "Pre", format : "pre" }
+				]
+			},
+			{
+				title : "Alignment",
+				items : [
+					{ title : "Left", icon : "alignleft", format : "alignleft" },
+					{ title : "Center", icon : "aligncenter", format : "aligncenter" },
+					{ title : "Right", icon : "alignright", format : "alignright" },
+					{ title : "Justify", icon : "alignjustify", format : "alignjustify" }
+				]
+			},
+			// additional
+			{
+				title : "Images",
+				items : [
+					{ title : 'Left Aligned Image', icon : "alignleft", selector : 'img', classes : 'left' },
+					{ title : 'Right Aligned Image', icon : "alignright", selector : 'img', classes : 'right' }
+				]
 			}
-
-			var format = this.convertSelectorToFormat(selector);
-
-			// set the custom title from the allowed selectors object/array
-			format.title = window.tinymce.importcss_allowed_selectors[selector];
-
-			return format;
-		},
+		],
 
 		height : 400,
 		width : 760
