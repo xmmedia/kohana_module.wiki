@@ -151,7 +151,7 @@ Add this like to `Gruntfile.js` under `uglify`: `'html/js/tinymce_config.min.js'
 
 [Download the latest version of TinyMCE](http://www.tinymce.com/download/download.php) (last tested with 4.0.12) and put the `tinymce` folder inside `html/js`. (The tinymce folder can be found at `tinymce/js/tinymce` in the TinyMCE archive.)
 
-Add [MoxieManager](http://moxiemanager.com/). (MoxieManager is a paid plugin for TinyMCE that makes working with images and files very easy, including the resizing and other changes to images.) Put the `moxiemanager` folder in `html/js/tinymce/plugins`. Then access the plugin folder in a web browser, ie, `http://www.exampl.com/js/tinymce/moxiemanager/`. On the Installation window, enter your license key and select "Session authenticator". In the "Session name" field, enter `tinymce_logged_in` and then click Install. This will display the default configuration. Change the following the config:
+Add [MoxieManager](http://moxiemanager.com/). (MoxieManager is a paid plugin for TinyMCE that makes working with images and files very easy, including the resizing and other changes to images.) Put the `moxiemanager` folder in `html/js/tinymce/plugins`. Then access the plugin folder in a web browser, ie, `http://www.example.com/js/tinymce/plugins/moxiemanager/`. On the Installation window, enter your license key and select "Session authenticator". In the "Session name" field, enter `tinymce_logged_in` and then click Install. This will display the default configuration. Change the following the config:
 ```php
 <?php
 // add at the top so we can the site's basic config
@@ -161,6 +161,8 @@ require_once('../../../../../application/init.php');
 $moxieManagerConfig['filesystem.rootpath'] = 'Uploads=../../../../uploads/images;PDFs=../../../../uploads/pdfs;Default Images=../../../../images';
 $moxieManagerConfig['authenticator.login_page'] = '/login';
 $moxieManagerConfig['filesystem.local.wwwroot'] = MOXIEMANAGER_FILESYSTEM_LOCAL_WWWROOT;
+$moxieManagerConfig['edit.line_endings'] = 'lf';
+$moxieManagerConfig['edit.encoding'] = 'utf-8';
 ```
 
 Create the folders in the `filesystem.rootpath` config above (where uses will be able to upload files). You may also want move some images and/or PDFs into these folders so users will immediately have access to them. They may also need their permissions reset (such as by using `reset_permissions.sh`).
