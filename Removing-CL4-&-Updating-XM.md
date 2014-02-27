@@ -5,7 +5,7 @@ These changes have all been completed on the [XM Template](https://github.com/xm
 Here are instructions and changes that need to be made to update to Kohana 3.3.1:
 
 ### Additional Changes
-Additional changes are included on the [Adding Grunt, Error Admin & Nav](https://github.com/xmmedia/kohana_module/wiki/Adding-Grunt,-Error-Admin-&-Nav) and [Glyphicons](https://github.com/xmmedia/kohana_module/wiki/Glyphicons) pages.
+Additional changes are included on the [Adding Grunt, Error Admin & Nav](https://github.com/xmmedia/kohana_module/wiki/Adding-Grunt,-Error-Admin-&-Nav) and [Glyphicons & Spinner](https://github.com/xmmedia/kohana_module/wiki/Glyphicons) pages.
 
 ### Submodules
 
