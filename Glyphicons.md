@@ -31,6 +31,6 @@ xm/images/xm_icons
 ```
 
 * Delete the `link_icons.sh` script in the root of the repo (no longer needed).
-* `loading.gif` has been replaced with an icon spinner, used as `HTML::icon('refresh spin')` or `<span class="glyphicons refresh spin"></span>`. `loading.gif` can be deleted once replaced.
+* `loading.gif` has been replaced with a CSS spinner, used as `HTML::spinner()` or `xm.spinner` in JS. `loading.gif` can be deleted once replaced.
 
 You should then be able to compile the SCSS without any errors.
