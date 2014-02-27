@@ -3,7 +3,7 @@
 [Removing CL4 & Updating XM](/xmmedia/kohana_module/wiki/Removing-CL4-&-Updating-XM)
 
 [Adding Grunt, Error Admin & Nav](/xmmedia/kohana_module/wiki/Adding-Grunt,-Error-Admin-&-Nav)  
-[Glyphicons](/xmmedia/kohana_module/wiki/Glyphicons)
+[Glyphicons & Spinner](/xmmedia/kohana_module/wiki/Glyphicons)
 
 ### Templates & Sample Code
 
