@@ -60,12 +60,11 @@ CREATE TABLE `user_reset` (
 ### CSS
 1. Change all cl4 imports and mixins (a find/replace will probably work). In most cases, cl4 changes to xm (although there are like yo be few of these).
 2. Copy the compass scripts from the template site.
-3. Remove this like from the config.rb: `add_import_path "html/cl4/css/sass"`
 3. Remove the the cl4 folders and sprite images inside the images dir.
 4. Update the `base.scss`, `_login.scss`, `_private_nav.scss`, `_media.scss`, and `_normalize.scss` (careful if you need need old IE support) from the template—may need to re-add the additional menus to lists/items.
-5. Run the `compass_create.sh` and then `compass_compile.sh` scripts or use codekit to do the compilation.
 6. If you've fully updated the CSS, also replace any `@extend .clearfix;` with `@extend %clearfix;`
 7. The `add_nbsp` option has been removed from `Form::checkboxes()` and `Form::radios()`. This may require adding additional CSS to get the checkboxes to aline properly. Also, horizontal checkboxes no longer have `&nbsp;`s between them.
+8. See [Adding Grunt, Error Admin & Nav](https://github.com/xmmedia/kohana_module/wiki/Adding-Grunt,-Error-Admin-&-Nav) for compiling the CSS & JS.
 
 ### JavaScript
 In most cases, cl4 can be replaced with xm.
