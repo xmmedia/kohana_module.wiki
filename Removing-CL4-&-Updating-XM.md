@@ -82,7 +82,7 @@ In most cases, cl4 can be replaced with xm.
 			unset($this->scripts['jquery_ui']);
 		}
 ```
-Also, remove the jQuery UI import in `base.scss` and move it to `private.scss`. In `css/scss/_vars.scss` you'll also need to add `$jquery_ui_images: "//ajax.googleapis.com/ajax/libs/jqueryui/1.10.3/themes/pepper-grinder/images/";`.
+Also, remove the jQuery UI import in `base.scss` and move it to `private.scss`. In `css/scss/_vars.scss` you'll also need to add `$jquery_ui_images: "//ajax.googleapis.com/ajax/libs/jqueryui/1.10.4/themes/smoothness/images/";`.
 
 ### Views
 Some of the views have been reorganized.
