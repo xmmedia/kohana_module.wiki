@@ -95,13 +95,15 @@ Add the TinyMCE config file in `html/js/tinymce_config.js` and make sure it's mi
 // the TinyMCE config
 
 // some pre config
-// can't use an object for some reason (haven't determined why)
-window.tinymce.baseURL = '/js/tinymce';
-window.tinymce.suffix = '.min';
+var tinyMCEPreInit = {
+	baseURL : '/js/tinymce',
+	suffix : '.min'
+};
 
 $(function() {
 	$('textarea.tinymce').tinymce({
-		// theme : "modern",
+		script_url : '/js/tinymce/tinymce.min.js',
+
 		plugins : [
 			"advlist autolink lists link image charmap print hr",
 			"searchreplace wordcount visualblocks visualchars code fullscreen",
@@ -148,6 +150,8 @@ $(function() {
 				title : "Blocks",
 				items : [
 					{ title : "Paragraph", format : "p" },
+					// additional
+					{ title : 'Bulleted List', selector : 'ul', classes : 'bullet_arrows' },
 					{ title : "Blockquote", format : "blockquote" },
 					{ title : "Div", format : "div" },
 					{ title : "Pre", format : "pre" }
