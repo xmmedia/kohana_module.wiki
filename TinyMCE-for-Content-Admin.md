@@ -150,8 +150,6 @@ $(function() {
 				title : "Blocks",
 				items : [
 					{ title : "Paragraph", format : "p" },
-					// additional
-					{ title : 'Bulleted List', selector : 'ul', classes : 'bullet_arrows' },
 					{ title : "Blockquote", format : "blockquote" },
 					{ title : "Div", format : "div" },
 					{ title : "Pre", format : "pre" }
