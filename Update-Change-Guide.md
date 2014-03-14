@@ -1,6 +1,4 @@
-#### February 25, 2014 – Glyphicons & Spinner
-
-[Changes](/xmmedia/kohana_module/wiki/Glyphicons)
+#### February 25, 2014 – [Glyphicons & Spinner](/xmmedia/kohana_module/wiki/Glyphicons)
 
 #### Previous Changes
 
