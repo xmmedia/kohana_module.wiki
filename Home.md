@@ -1,6 +1,6 @@
 # XM Kohana Module
 
-### [Update/Change Guide](/xmmedia/kohana_module/wiki/Update-Change-Guide)  
+#### [Update/Change Guide](/xmmedia/kohana_module/wiki/Update-Change-Guide)  
 
 [Removing CL4 & Updating XM](/xmmedia/kohana_module/wiki/Removing-CL4-&-Updating-XM)  
 [Adding Grunt, Error Admin & Nav](/xmmedia/kohana_module/wiki/Adding-Grunt,-Error-Admin-&-Nav)  
