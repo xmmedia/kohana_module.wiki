@@ -1,3 +1,7 @@
+#### March 2, 2014 – Updating Normalize
+Normalize has been updated v3.0.0  
+[Commit](/xmmedia/xm_template/commit/309b89ef434614006b2b8819c4d63618ea86e493)
+
 #### February 25, 2014 – [Glyphicons & Spinner](/xmmedia/kohana_module/wiki/Glyphicons)
 
 #### February 24, 2014 – New `%clearfix`
