@@ -1,3 +1,15 @@
+#### March 18, 2014 – Moving to Local Copies of jQuery
+Because of the minor speed difference and possible speed increase, we've changed to local copies of jQuery and jQuery UI (including the UI images). The template includes a customized version of jQuery UI including only Datepicker & Dialog (along with any required additional pieces).
+
+1. Update the XM modules.
+2. Copy the jQuery UI images from the template images dir: `/html/images/jqueryui/`
+3. If you want to update the local version of jQuery and/or jQuery UI, copy the JS files from the template.
+4. Update `Gruntfile.js` to include `jquery.min.js` in `base.min.js` and `jquery-ui.min.js` in `private.min.js`. If jQuery UI is needed on the public side of the site, move `jquery-ui.min.js` to `base.min.js`.
+5. Remove the unset of `jquery_ui` from `Controller_Public` (it's no longer added separately): `unset($this->scripts['jquery_ui']);`
+6. Change the jQuery UI image path to: `$jquery_ui_images: "/images/jqueryui/";`
+7. Run `grunt` to recompile JS files.
+8. Make sure any other instances of `ajax.googleapis.com` have been removed/replaced.
+
 #### March 2, 2014 – Updating Normalize
 Normalize has been updated v3.0.0  
 [Commit](/xmmedia/xm_template/commit/309b89ef434614006b2b8819c4d63618ea86e493)
