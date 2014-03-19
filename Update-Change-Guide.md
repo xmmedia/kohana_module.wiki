@@ -25,5 +25,5 @@ The grid has been changed to use `min-width` instead of `max-width`.
 [Commit](/xmmedia/xm_template/commit/e82a89f9a62eef4564ed41bca01a7cf1e5e2b2da)
 
 #### Previous Changes
-[Removing CL4 & Updating XM](/xmmedia/kohana_module/wiki/Removing-CL4-&-Updating-XM)  
-[Adding Grunt, Error Admin & Nav](/xmmedia/kohana_module/wiki/Adding-Grunt,-Error-Admin-&-Nav)
+[Adding Grunt, Error Admin & Nav](/xmmedia/kohana_module/wiki/Adding-Grunt,-Error-Admin-&-Nav)  
+[Removing CL4 & Updating XM](/xmmedia/kohana_module/wiki/Removing-CL4-&-Updating-XM)
