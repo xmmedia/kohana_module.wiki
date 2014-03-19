@@ -10,7 +10,7 @@ Because of the minor speed difference and possible speed increase, we've changed
 7. Run `grunt` to recompile JS files.
 8. Make sure any other instances of `ajax.googleapis.com` have been removed/replaced.
 
-#### March 2, 2014 – Updating Normalize
+#### March 2, 2014 – Updating [Normalize.css](http://necolas.github.io/normalize.css/)
 Normalize has been updated v3.0.0  
 [Commit](/xmmedia/xm_template/commit/309b89ef434614006b2b8819c4d63618ea86e493)
 
