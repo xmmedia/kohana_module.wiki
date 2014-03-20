@@ -60,7 +60,6 @@ class Controller_XMAdmin extends Controller_XM_XMAdmin {
 		if ($this->auto_render) {
 			// add tinymce and tinymce config
 			$this->add_script('tinymce_jquery', 'js/tinymce/jquery.tinymce.min.js')
-				->add_script('tinymce', 'js/tinymce/tinymce.min.js')
 				->add_script('tinymce_config', 'js/tinymce_config.min.js');
 		}
 	}
