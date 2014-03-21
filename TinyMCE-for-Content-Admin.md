@@ -119,6 +119,8 @@ $(function() {
 		content_css : "/css/base.css,/css/public.css,/css/tinymce_content.css",
 		body_class : "tinymce_content",
 
+		fontsize_formats: "8px 10px 12px 14px–Default 18px 20px 24px 30px 36px",
+
 		// this is the default list of types in the Format > Formats menu plus a couple extras
 		// more info: http://www.tinymce.com/wiki.php/Configuration:style_formats
 		style_formats : [
