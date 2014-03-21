@@ -110,8 +110,8 @@ $(function() {
 			"paste textcolor moxiemanager"
 		],
 
-		toolbar1 : "bold italic | alignleft aligncenter alignright | formatselect | table | removeformat | charmap | print fullscreen | spellchecker | visualchars visualblocks nonbreaking",
-		toolbar2 : "cut copy paste | searchreplace | undo redo | bullist numlist | link unlink image insertfile media code | forecolor backcolor",
+		toolbar1 : "undo redo | cut copy paste | searchreplace | bold italic | alignleft aligncenter alignright | formatselect | fontsizeselect | removeformat",
+		toolbar2 : "table | bullist numlist | link unlink image insertfile media code | forecolor backcolor | charmap | fullscreen | spellchecker | visualchars visualblocks nonbreaking",
 
 		relative_urls : false,
 		image_advtab: true,
