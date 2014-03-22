@@ -1,3 +1,6 @@
+#### March 22, 2014 – Updated Retina Media Query
+Updated the ["retina" media query](/xmmedia/xm_template/blob/kohana_v3.3/master/html/css/sass/_media.scss#L41) to be more future proof.
+
 #### March 18, 2014 – Moving to Local Copies of jQuery
 Because of the minor speed difference and possible speed increase, we've changed to local copies of jQuery and jQuery UI (including the UI images). The template includes a customized version of jQuery UI including only Datepicker & Dialog (along with any required additional pieces).
 
