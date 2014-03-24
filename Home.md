@@ -16,6 +16,7 @@
 * [Navigation](/xmmedia/kohana_module/wiki/Navigation)
 * [Debugging with Kohana](/xmmedia/kohana_module/wiki/Debugging-with-Kohana)
 * [Form Tag](/xmmedia/kohana_module/wiki/Form-Tag)
+* [JS Force Numbers Only](/xmmedia/kohana_module/wiki/JS-Force-Numbers-Only)
 
 ### Scripts
 * [Compass](/xmmedia/kohana_module/wiki/Compass)
