@@ -1,3 +1,8 @@
+#### March 23, 2014 – Removed Extra JS in base.js: numeric & checkbox helpers
+If still needed them, they can be found here:
+* [JS Force Numbers Only](/xmmedia/kohana_module/wiki/JS-Force-Numbers-Only)
+* [JS Checkbox Helpers](/xmmedia/kohana_module/wiki/JS-Checkbox-Helpers)
+
 #### March 22, 2014 – Updated Retina Media Query
 Updated the ["retina" media query](/xmmedia/xm_template/blob/kohana_v3.3/master/html/css/sass/_media.scss#L41) to be more future proof.
 
