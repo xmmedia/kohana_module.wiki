@@ -111,7 +111,7 @@ $(function() {
 		],
 
 		toolbar1 : "undo redo | cut copy paste | bold italic | alignleft aligncenter alignright | formatselect | styleselect | fontsizeselect | removeformat",
-		toolbar2 : "table | bullist numlist | link unlink image insertfile media code | forecolor backcolor | charmap | fullscreen | spellchecker | visualchars visualblocks nonbreaking",
+		toolbar2 : "table | bullist numlist | link unlink image insertfile media | forecolor backcolor | charmap | fullscreen | spellchecker | visualchars visualblocks nonbreaking",
 
 		relative_urls : false,
 		image_advtab: true,
