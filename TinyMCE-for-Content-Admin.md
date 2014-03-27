@@ -107,14 +107,17 @@ $(function() {
 			"advlist autolink lists link image charmap print hr",
 			"searchreplace wordcount visualblocks visualchars code fullscreen",
 			"media nonbreaking table contextmenu",
-			"paste textcolor moxiemanager"
+			"paste textcolor moxiemanager spellchecker"
 		],
 
-		toolbar1 : "undo redo | cut copy paste | searchreplace | bold italic | alignleft aligncenter alignright | formatselect | fontsizeselect | removeformat",
+		toolbar1 : "undo redo | cut copy paste | bold italic | alignleft aligncenter alignright | formatselect | styleselect | fontsizeselect | removeformat",
 		toolbar2 : "table | bullist numlist | link unlink image insertfile media code | forecolor backcolor | charmap | fullscreen | spellchecker | visualchars visualblocks nonbreaking",
 
 		relative_urls : false,
 		image_advtab: true,
+		spellchecker_languages: "English=en_CA",
+		spellchecker_language: 'en_CA',
+		spellchecker_rpc_url: 'spellchecker.php',
 
 		content_css : "/css/base.css,/css/public.css,/css/tinymce_content.css",
 		body_class : "tinymce_content",
@@ -172,7 +175,7 @@ $(function() {
 					{ title : 'Left Aligned Image', icon : "alignleft", selector : 'img', classes : 'left' },
 					{ title : 'Right Aligned Image', icon : "alignright", selector : 'img', classes : 'right' }
 				]
-			}
+			},
 		],
 
 		height : 400,
