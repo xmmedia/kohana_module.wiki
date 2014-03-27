@@ -110,14 +110,7 @@ $(function() {
 			"paste textcolor moxiemanager spellchecker"
 		],
 
-		menu : {
-			edit   : { title : 'Edit'  , items : 'undo redo | cut copy paste pastetext | selectall' },
-			insert : { title : 'Insert', items : 'link media | template hr' },
-			view   : { title : 'View'  , items : 'visualaid' },
-			format : { title : 'Format', items : 'bold italic underline strikethrough superscript subscript | formats | removeformat' },
-			table  : { title : 'Table' , items : 'inserttable tableprops deletetable | cell row column' },
-			tools  : { title : 'Tools' , items : 'spellchecker code '}
-		},
+		menubar: "edit insert view format table tools",
 
 		toolbar1 : "undo redo | cut copy paste | bold italic | alignleft aligncenter alignright | formatselect | styleselect | fontsizeselect | removeformat",
 		toolbar2 : "table | bullist numlist | link unlink image insertfile media | forecolor backcolor | charmap | fullscreen | spellchecker | visualchars visualblocks nonbreaking",
