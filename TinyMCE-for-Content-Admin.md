@@ -104,7 +104,7 @@ $(function() {
 		script_url : '/js/tinymce/tinymce.min.js',
 
 		plugins : [
-			"advlist autolink lists link image charmap print hr",
+			"advlist autolink lists link image charmap hr",
 			"searchreplace wordcount visualblocks visualchars code fullscreen",
 			"media nonbreaking table contextmenu",
 			"paste textcolor moxiemanager spellchecker"
