@@ -91,3 +91,36 @@ Route::set('gallery_photo', 'gallery/photo/<id>/<size>(.<timestamp>).jpg')
 		$this->response->send_file($resize_image_path, 'gallery_photo-' . $photo->pk() . '.jpg', array('inline' => TRUE, 'delete' => $custom_size));
 	} // function action_photo
 ```
+
+### Model Method
+
+```php
+	/**
+	 * Generates the URI for the photo.
+	 *
+	 * @param   string  $size  The size to include in the URI.
+	 *
+	 * @return  string
+	 */
+	public function photo_uri($size) {
+		return Route::get('gallery_photo')->uri(array(
+			'id' => $this->pk(), 
+			'size' => $size, 
+			'timestamp' => $this->timestamp(),
+		));
+	}
+
+	/**
+	 * Returns the timestamp of the photo or NULL if the file doesn't exist.
+	 *
+	 * @return  int
+	 */
+	public function timestamp() {
+		$file_path = $this->get_filename_with_path('filename');
+		if (file_exists($file_path)) {
+			return filemtime($file_path);
+		} else {
+			return NULL;
+		}
+	}
+```
