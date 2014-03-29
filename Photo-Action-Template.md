@@ -104,8 +104,8 @@ Route::set('gallery_photo', 'gallery/photo/<id>/<size>(.<timestamp>).jpg')
 	 */
 	public function photo_uri($size) {
 		return Route::get('gallery_photo')->uri(array(
-			'id' => $this->pk(), 
-			'size' => $size, 
+			'id' => $this->pk(),
+			'size' => $size,
 			'timestamp' => $this->timestamp(),
 		));
 	}
