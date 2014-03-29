@@ -92,7 +92,7 @@ Route::set('gallery_photo', 'gallery/photo/<id>/<size>(.<timestamp>).jpg')
 	} // function action_photo
 ```
 
-### Model Method
+### Model Methods
 
 ```php
 	/**
