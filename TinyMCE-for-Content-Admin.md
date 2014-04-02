@@ -177,7 +177,7 @@ $(function() {
 					{ title : 'Left Aligned Image', icon : "alignleft", selector : 'img', classes : 'left' },
 					{ title : 'Right Aligned Image', icon : "alignright", selector : 'img', classes : 'right' }
 				]
-			},
+			}
 		],
 
 		height : 400,
