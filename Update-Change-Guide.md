@@ -15,8 +15,9 @@ Because of the minor speed difference and possible speed increase, we've changed
 4. Update `Gruntfile.js` to include `jquery.min.js` in `base.min.js` and `jquery-ui.min.js` in `private.min.js`. If jQuery UI is needed on the public side of the site, move `jquery-ui.min.js` to `base.min.js`.
 5. Remove the unset of `jquery_ui` from `Controller_Public` (it's no longer added separately): `unset($this->scripts['jquery_ui']);`
 6. Change the jQuery UI image path to: `$jquery_ui_images: "/images/jqueryui/";`
-7. Run `grunt` to recompile JS files.
-8. Make sure any other instances of `ajax.googleapis.com` have been removed/replaced.
+7. Move the jQuery UI date picker defaults to `private.js` (from base.js).
+8. Run `grunt` to recompile JS files.
+9. Make sure any other instances of `ajax.googleapis.com` have been removed/replaced.
 
 #### March 2, 2014 – Updating [Normalize.css](http://necolas.github.io/normalize.css/)
 Normalize has been updated v3.0.0  
