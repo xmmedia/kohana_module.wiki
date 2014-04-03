@@ -8,6 +8,7 @@ Adding the following will display information for the user on the entry form.
  
 	protected $_field_help = array(
 		'field_name' => array(
+			'add_edit' => 'Help',
 			'add' => 'Help',
 			'edit' => 'Help',
 		),
