@@ -9,6 +9,11 @@ Adding the following will display information for the user on the entry form.
 	protected $_field_help = array(
 		'field_name' => array(
 			'add_edit' => 'Help',
+		),
+	);
+	// *** or ***
+	protected $_field_help = array(
+		'field_name' => array(
 			'add' => 'Help',
 			'edit' => 'Help',
 		),
