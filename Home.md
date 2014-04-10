@@ -18,6 +18,7 @@
 * [Form Tag](/xmmedia/kohana_module/wiki/Form-Tag)
 * [JS Force Numbers Only](/xmmedia/kohana_module/wiki/JS-Force-Numbers-Only)
 * [JS Checkbox Helpers](/xmmedia/kohana_module/wiki/JS-Checkbox-Helpers)
+* [Glyphicons Style Sheet](/xmmedia/kohana_module/wiki/Glyphicons-Style-Sheet)
 
 ### Scripts
 * [Compass](/xmmedia/kohana_module/wiki/Compass)
