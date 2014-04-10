@@ -49,7 +49,7 @@ Add the following to `application/classes/Controller/Public.php` to add the cont
 			}
 ```
 
-You may also want to add a separate [Glyphicons Style Sheet](/xmmedia/kohana_module/wiki/Glyphicons-Style-Sheet).
+You may also want to add a separate [Glyphicons Style Sheet](/xmmedia/kohana_module/wiki/Glyphicons-Style-Sheet) for the edit icons on public pages.
 
 Add `application/classes/Controller/XMAdmin.php` to add TinyMCE for the DB Admin.
 ```php
