@@ -1,3 +1,9 @@
+#### April 10, 2014 – Profile edit changes
+The profile edit was made into a more customized form. If customizations were made to this form within the app, they may need to be tweaked.
+* `Model_User_Profile` and `Model_User_Password` have been removed. `Model_User_Profile` has been replaced with `Model_User_Profile::set_for_profile_edit()`.
+* The password change form has been moved to a separate page/action with a separate view.
+* An additional style sheet, `xm/css/account.css` has been added to customize the look for the account page.
+
 #### March 23, 2014 – Removed Extra JS in base.js: numeric & checkbox helpers
 If still needed them, they can be found here:
 * [JS Force Numbers Only](/xmmedia/kohana_module/wiki/JS-Force-Numbers-Only)
