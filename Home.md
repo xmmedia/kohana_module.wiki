@@ -19,6 +19,7 @@
 * [JS Force Numbers Only](/xmmedia/kohana_module/wiki/JS-Force-Numbers-Only)
 * [JS Checkbox Helpers](/xmmedia/kohana_module/wiki/JS-Checkbox-Helpers)
 * [Glyphicons Style Sheet](/xmmedia/kohana_module/wiki/Glyphicons-Style-Sheet)
+* [Custom Login Views](/xmmedia/kohana_module/wiki/Custom-Login-Views)
 
 ### Scripts
 * [Compass](/xmmedia/kohana_module/wiki/Compass)
