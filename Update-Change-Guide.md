@@ -1,5 +1,5 @@
 #### April 12, 2014 – `ORM::save_values()` Fix
-`ORM::save_values()` no longer allows setting of the primary key or retrieval of the record. This is a security fix so users can't load other DB records by changing the post.
+`ORM::save_values()` no longer allows setting of the primary key or retrieval of the record. This is a security fix so users can't load other DB records by changing the post. Check to make sure any uses of `save_values()` are on already loaded or new models.
 
 #### April 10, 2014 – Profile edit changes
 The profile edit was made into a more customized form. If customizations were made to this form within the app, they may need to be tweaked.
