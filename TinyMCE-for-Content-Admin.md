@@ -209,8 +209,6 @@ $moxieManagerConfig['edit.encoding'] = 'utf-8';
 Create the folders in the `filesystem.rootpath` config above (where uses will be able to upload files). You may also want move some images and/or PDFs into these folders so users will immediately have access to them. They may also need their permissions reset (such as by using `reset_permissions.sh`).
 
 The configuration also includes a spellchecker. It's set to use the [TinyMCE Spellchecker](/tinymce/tinymce_spellchecker_php), but unfortunately the master branch has some bugs. To get it working, we manually merged in some of the pull requests:
-* https://github.com/tinymce/tinymce_spellchecker_php/pull/15/files
-* https://github.com/tinymce/tinymce_spellchecker_php/pull/11/files
 * https://github.com/tinymce/tinymce_spellchecker_php/pull/12/files
 * https://github.com/tinymce/tinymce_spellchecker_php/pull/14/files
 
