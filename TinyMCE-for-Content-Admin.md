@@ -212,7 +212,7 @@ The configuration also includes a spellchecker. It's set to use the [TinyMCE Spe
 * https://github.com/tinymce/tinymce_spellchecker_php/pull/12/files
 * https://github.com/tinymce/tinymce_spellchecker_php/pull/14/files
 
-Put the code in `html/js/tinymce/plugins/spellchecker/`. The configuration also need to be changed in `spellchecker.php`. Change the `engine` to `enchant`. This will mean the Enchant PHP plugin needs to be install on the server, along with the dictionary, such as `aspell-en`.
+Put the code in `html/js/tinymce/plugins/spellchecker/`. The configuration also need to be changed in `spellchecker.php`. Comment out the line for `enchant_dicts_path`. This will mean the Enchant PHP plugin needs to be install on the server, along with the dictionary, such as `aspell-en`.
 
 Change the default login redirect in `application/config/auth.php`:
 ```php
