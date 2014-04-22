@@ -24,3 +24,4 @@
 ### Scripts
 * [Compass](/xmmedia/kohana_module/wiki/Compass)
 * [Full Update Script](/xmmedia/kohana_module/wiki/Full-Update-Script)
+* [DB Change Controller](/xmmedia/kohana_module/wiki/DB-Change-Controller)
