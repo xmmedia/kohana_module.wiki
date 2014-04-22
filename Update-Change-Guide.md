@@ -7,6 +7,7 @@ DELETE FROM `permission` WHERE `permission` = 'db_change/index';
 
 #### April 22, 2014 – MySQLi
 Added support for MySQLi by pulling in the classes from the Kohana Database module.  
+To change existing sites to MySQLi (recommended), change the database config `type` to `MySQLi`  
 [Commit](/xmmedia/kohana_module/commit/b267cce24ae423aa6f4cf9552c1702daa9304443)
 
 #### April 12, 2014 – `ORM::save_values()` Fix
