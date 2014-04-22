@@ -1,3 +1,10 @@
+#### April 22, 2014 – DB Change Controller
+Removed the DB Change Controller – not really used any more nor was it as secure as it could have been. Includes removing the permission:
+```sql
+DELETE FROM `group_permission` WHERE `permission_id` = (SELECT `id` FROM `permission` WHERE `permission` = 'db_change/index');
+DELETE FROM `permission` WHERE `permission` = 'db_change/index';
+```
+
 #### April 22, 2014 – MySQLi
 Added support for MySQLi by pulling in the classes from the Kohana Database module.  
 [Commit](/xmmedia/kohana_module/commit/b267cce24ae423aa6f4cf9552c1702daa9304443)
