@@ -4,6 +4,7 @@ Removed the DB Change Controller – not really used any more nor was it as secu
 DELETE FROM `group_permission` WHERE `permission_id` = (SELECT `id` FROM `permission` WHERE `permission` = 'db_change/index');
 DELETE FROM `permission` WHERE `permission` = 'db_change/index';
 ```
+[Commit](/xmmedia/kohana_module/commit/2c7a8d29dd26a090a2890a5c7bf0866acdbcdbf3)
 
 #### April 22, 2014 – MySQLi
 Added support for MySQLi by pulling in the classes from the Kohana Database module.  
