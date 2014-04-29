@@ -9,7 +9,7 @@ DELETE FROM `permission` WHERE `permission` = 'db_change/index';
 #### April 22, 2014 – MySQLi
 Added support for MySQLi by pulling in the classes from the Kohana Database module.  
 To change existing sites to MySQLi (recommended), change the database config `type` to `MySQLi`  
-[Commit](/xmmedia/kohana_module/commit/b267cce24ae423aa6f4cf9552c1702daa9304443)
+[Commit](/xmmedia/kohana_module/commit/b267cce24ae423aa6f4cf9552c1702daa9304443) + Additional changes on Apr 29, 2014 related to change scripts and the SQL parser
 
 #### April 12, 2014 – `ORM::save_values()` Fix
 `ORM::save_values()` no longer allows setting of the primary key or retrieval of the record. This is a security fix so users can't load other DB records by changing the post. Check to make sure any uses of `save_values()` are on already loaded or new models.
