@@ -3,6 +3,10 @@ Modernizr has been moved to `base.min.js`, while `html5shiv.min.js` has been inl
 This changed is based on the comments by [Paul Irish](/Modernizr/Modernizr/issues/878#issuecomment-41448059).  
 [Commit](/xmmedia/xm_template/commit/32121edd77fdeb74f7870471262328abc92fbbb0)
 
+#### May 8, 2014 – Beanstalk Deploy Script Changes
+Changing the Beanstalk deploy script to use `minion` and also making the deploy script executable.  
+[Commit](/xmmedia/xm_template/commit/9d00083d45b688b049dbf870db73c6f36f7fd302)
+
 #### April 22, 2014 – DB Change Controller
 Removed the DB Change Controller – not really used any more nor was it as secure as it could have been. Includes removing the permission:
 ```sql
