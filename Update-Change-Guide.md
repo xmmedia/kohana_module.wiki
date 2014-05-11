@@ -1,4 +1,4 @@
-#### May 10, 2014 – ORM Default Value Change
+#### May 10, 2014 – ORM Default Value Change for Add Mode
 Instead of using `empty()` to determine if a field value is empty on `add`, the field/column must now be `=== NULL`. If this doesn't work for your project, you can override `ORM::field_value()`.   
 [Commit](/xmmedia/kohana_module/commit/541035d9307387db64092039a7bfac7d588a2923)
 
