@@ -1,3 +1,7 @@
+#### May 10, 2014 – ORM Default Value Change
+Instead of using `empty()` to determine if a field value is empty on `add`, the field/column must now be `=== NULL`. If this doesn't work for your project, you can override `ORM::field_value()`.   
+[Commit](/xmmedia/kohana_module/commit/541035d9307387db64092039a7bfac7d588a2923)
+
 #### May 9, 2014 – Modernizr to base.min.js
 Modernizr has been moved to `base.min.js`, while `html5shiv.min.js` has been inlined in the header in an <IE9 conditional. This means adding `modernizr.min.js` to the `base.min.js` uglify config in `Gruntfile.js` and modifying the `head.php` view(s).  
 This changed is based on the comments by [Paul Irish](/Modernizr/Modernizr/issues/878#issuecomment-41448059).  
