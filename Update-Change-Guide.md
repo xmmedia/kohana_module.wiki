@@ -1,3 +1,7 @@
+#### May 26, 2014 - Phone with Extension Validation
+Added validation for phone numbers with extensions as the regular validation won't work because the length is not within the valid list. To use this validation method: `array('phone_with_ext'),`
+[Commit](/xmmedia/kohana_module/commit/0980ea9f4b49e314938cd8bd57b3616d1a3f7e73)
+
 #### May 10, 2014 – ORM Default Value Change for Add Mode
 Instead of using `empty()` to determine if a field value is empty on `add`, the field/column must now be `=== NULL`. If this doesn't work for your project, you can override `ORM::field_value()`.   
 [Commit](/xmmedia/kohana_module/commit/541035d9307387db64092039a7bfac7d588a2923)
