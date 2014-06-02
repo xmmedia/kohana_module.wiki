@@ -1,3 +1,8 @@
+### 20140601 - TinyMCE/Moxiemanager Config Changes
+A bunch of changes to the configuration to TinyMCE and Moxiemanager. These have been documented in the [TinyMCE & Content Admin page](xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin). Here's the [diffs for the wiki](/xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin/_compare/702b1ff0bd46c5b1ec2f56d69f0594a23555d630...615f20044e8f5d34f8573dc71af04ee158e053e4).   
+These changes won't break existing installs, but it'd be recommended to do them.
+
+
 #### May 26, 2014 - Phone with Extension Validation
 Added validation for phone numbers with extensions as the regular validation won't work because the length is not within the valid list. To use this validation method: `array('phone_with_ext'),`
 [Commit](/xmmedia/kohana_module/commit/0980ea9f4b49e314938cd8bd57b3616d1a3f7e73)
