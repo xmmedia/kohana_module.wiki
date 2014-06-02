@@ -1,4 +1,4 @@
-### 20140601 - TinyMCE/Moxiemanager Config Changes
+#### 20140601 - TinyMCE/Moxiemanager Config Changes
 A bunch of changes to the configuration to TinyMCE and Moxiemanager. These have been documented in the [TinyMCE & Content Admin page](xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin). Here's the [diffs for the wiki](/xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin/_compare/702b1ff0bd46c5b1ec2f56d69f0594a23555d630...615f20044e8f5d34f8573dc71af04ee158e053e4). Includes configuring the favourites & history in Moxiemanager.     
 These changes won't break existing installs, but it'd be recommended to do them.
 
