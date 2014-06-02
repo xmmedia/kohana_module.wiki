@@ -225,3 +225,17 @@ Change the default login redirect in `application/config/auth.php`:
 1. Add an item to the "Content - Page" table in the DB Admin for the page that the content will be on.
 2. Add an item to the "Content" table in the DB Admin for the record. The `code` field must be unique and will be used to retrieve the content.
 3. Replace the content with `<?php echo Content::display('content_code'); ?>`
+
+### Other Settings
+```php
+        // this is the default menu with the plugins enabled above
+        menu : {
+            file   : {title : 'File'  , items : 'newdocument'},
+            edit   : { title : 'Edit'  , items : 'undo redo | cut copy paste pastetext | selectall | searchreplace' },
+            insert : { title : 'Insert', items : 'media image link | charmap template hr nonbreaking' },
+            view   : { title : 'View'  , items : 'visualchars visualblocks visualaid | fullscreen' },
+            format : { title : 'Format', items : 'bold italic underline strikethrough superscript subscript | formats | removeformat' },
+            table  : { title : 'Table' , items : 'inserttable tableprops deletetable | cell row column' },
+            tools  : { title : 'Tools' , items : 'spellchecker code '}
+        },
+```
