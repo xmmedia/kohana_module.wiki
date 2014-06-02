@@ -2,7 +2,7 @@ The following are the instructions for setting up [TinyMCE](http://www.tinymce.c
 
 **Note** All of this is based on the default XM Template and may require tweaking depending on the site's setup.
 
-Add `application/classes/Auth/ORM.php`. This will set the PHP session key `tinymce_logged_in` that will be used within MoxieManager for authentication. It checks to see if the user has access to the DB admin and the content admin.
+Add `application/classes/Auth/ORM.php`. This will set the PHP session keys `tinymce_logged_in` and `tinymce_username` that will be used within MoxieManager for authentication. It checks to see if the user has access to the DB admin and the content admin.
 ```php
 <?php defined('SYSPATH') or die('No direct access allowed.');
 
@@ -21,6 +21,7 @@ class Auth_ORM extends XM_Auth {
 
 			session_start();
 			$_SESSION['tinymce_logged_in'] = TRUE;
+			$_SESSION['tinymce_username'] = Auth::instance()->get_user()->username;
 		}
 
 		return $return;
@@ -31,6 +32,9 @@ class Auth_ORM extends XM_Auth {
 		session_start();
 		if (array_key_exists('tinymce_logged_in', $_SESSION)) {
 			unset($_SESSION['tinymce_logged_in']);
+		}
+		if (array_key_exists('tinymce_username', $_SESSION)) {
+			unset($_SESSION['tinymce_username']);
 		}
 
 		return parent::logout($destroy, $logout_all);
@@ -71,7 +75,8 @@ class Controller_XMAdmin extends Controller_XM_XMAdmin {
 Add a constant for use in the MoxieManager config with the path to the docroot dir. It's best to put this in the init files (in `application/config/inits/`) as this maybe different on different servers. You'll also need to update the currently setup `init.php` file.
 ```php
 <?php
-define('MOXIEMANAGER_FILESYSTEM_LOCAL_WWWROOT', '/path/to/html');
+define('MOXIEMANAGER_FILESYSTEM_LOCAL_WWWROOT', '[/path/to/html]');
+define('MOXIEMANAGER_DATA_STORE', '[/path/to/private/uploads]/moxiemanager_data');
 ```
 
 Add `html/css/tinymce_content.css` by creating the `html/css/scss/tinymce_content.scss` with something similar to the following. This will be loaded within the TinyMCE editor to control the formatting of the editing box. You'll probably want to copy in some of the CSS used for the content areas of the website.
@@ -201,9 +206,16 @@ require_once('../../../../../application/init.php');
 // change the following config options to (these are located throughout the config file)
 $moxieManagerConfig['filesystem.rootpath'] = 'Uploads=../../../../uploads/images;PDFs=../../../../uploads/pdfs;Default Images=../../../../images';
 $moxieManagerConfig['authenticator.login_page'] = '/login';
+$moxieManagerConfig['SessionAuthenticator.logged_in_key'] = 'tinymce_logged_in';
+$moxieManagerConfig['SessionAuthenticator.user_key'] = 'tinymce_username';
 $moxieManagerConfig['filesystem.local.wwwroot'] = MOXIEMANAGER_FILESYSTEM_LOCAL_WWWROOT;
+$moxieManagerConfig['filesystem.local.cache'] = true;
 $moxieManagerConfig['edit.line_endings'] = 'lf';
 $moxieManagerConfig['edit.encoding'] = 'utf-8';
+$moxieManagerConfig['cache.connection'] = "sqlite:" . MOXIEMANAGER_DATA_STORE . "/cache.s3db";
+$moxieManagerConfig['storage.path'] = MOXIEMANAGER_DATA_STORE;
+$moxieManagerConfig['favorites.max'] = 100;
+$moxieManagerConfig['history.max'] = 50;
 ```
 
 Create the folders in the `filesystem.rootpath` config above (where uses will be able to upload files). You may also want move some images and/or PDFs into these folders so users will immediately have access to them. They may also need their permissions reset (such as by using `reset_permissions.sh`).
@@ -227,8 +239,8 @@ Change the default login redirect in `application/config/auth.php`:
 3. Replace the content with `<?php echo Content::display('content_code'); ?>`
 
 ### Other Settings
-```php
-        // this is the default menu with the plugins enabled above
+The defaults for the menu based on the plugins enabled in the TinyMCE config above:
+```js
         menu : {
             file   : {title : 'File'  , items : 'newdocument'},
             edit   : { title : 'Edit'  , items : 'undo redo | cut copy paste pastetext | selectall | searchreplace' },
@@ -238,4 +250,14 @@ Change the default login redirect in `application/config/auth.php`:
             table  : { title : 'Table' , items : 'inserttable tableprops deletetable | cell row column' },
             tools  : { title : 'Tools' , items : 'spellchecker code '}
         },
+```
+
+Allowing "all" the options on an iframe (this is based on a Wistia video):
+```js
+extended_valid_elements : "iframe[src|allowtransparency|frameborder|alt|title|scrolling|class|name|allowfullscreen|mozallowfullscreen|webkitallowfullscreen|oallowfullscreen|msallowfullscreen|width|height|align]",
+```
+
+Value to add font selection to the toolboar:
+```js
+fontselect
 ```
