@@ -6,7 +6,7 @@ Updating:
 1. Copy [`package.json`](/) from the XM Template.
 2. Delete the `node_modules` directory and then run `npm install` to install the new node modules. (Deleting the `node_modules` dir is not required, but makes for a cleaner site.)
 2. Add [`gulpfile.js`](/) to the root of the site/repo from the XM Template:
-3. Move any additions from `Gruntfile.js` to `gulpfile.js`. Most of these can be added in the paths var.
+3. Move any additions from `Gruntfile.js` to `gulpfile.js`. Most of these can be added in the paths var. See the [XM Cart setup instructions](/xmmedia/xm_cart/wiki/Setup-Install) for what to put in for the cart.
 2. If the Compass mixin `inline-image()` is used, it can just be replaced with `url()`. The Gulp config has builtin code convert SVG's into data URIs, but can be customized to support other types as well. Gulp is set to inline *all* images within the CSS, so be careful what is set in base64 config.
 5. Remove the `compass` import from all files.
 6. Recompile all files with `gulp`
