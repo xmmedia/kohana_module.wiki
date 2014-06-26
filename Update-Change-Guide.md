@@ -1,15 +1,15 @@
 #### 20140626 - Changing to [Gulp](http://gulpjs.com/), Removing Compass, Sourcemaps
 This is mainly because Grunt has lost it's appeal in the developer community. The CSS shouldn't have any real changes, other than maybe an extra view lines unless you're using a lot of mixins of Compass. New sourcemap files will also be created for JavaScript.
 
-1. Copy [`package.json`](/) from the XM Template.
+1. Copy [`package.json`](/xmmedia/xm_template/blob/kohana_v3.3/master/package.json) from the XM Template.
 2. Delete the `node_modules` directory and then run `npm install` to install the new node modules. (Deleting the `node_modules` dir is not required, but makes for a cleaner site.)
-2. Add [`gulpfile.js`](/) to the root of the site/repo from the XM Template:
+2. Add [`gulpfile.js`](/xmmedia/xm_template/blob/kohana_v3.3/master/gulpfile.js) to the root of the site/repo from the XM Template:
 3. Move any additions from `Gruntfile.js` to `gulpfile.js`. Most of these can be added in the paths var. See the [XM Cart setup instructions](/xmmedia/xm_cart/wiki/Setup-Install) for what to put in for the cart.
 2. If the Compass mixin `inline-image()` is used, it can just be replaced with `url()`. The Gulp config has builtin code convert SVG's into data URIs, but can be customized to support other types as well. Gulp is set to inline *all* images within the CSS, so be careful what is set in base64 config.
 5. Remove the `compass` import from all files.
 6. Recompile all files with `gulp`
 
-[Commit](/)
+[Commit](/xmmedia/xm_template/commit/cb5687c73ad6fcd59e282789ecf1d5080bb509a5)
 
 #### 20140601 - TinyMCE/Moxiemanager Config Changes
 A bunch of changes to the configuration to TinyMCE and Moxiemanager. These have been documented in the [TinyMCE & Content Admin page](xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin). Here's the [diffs for the wiki](/xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin/_compare/702b1ff0bd46c5b1ec2f56d69f0594a23555d630...615f20044e8f5d34f8573dc71af04ee158e053e4). Includes configuring the favourites, history and cache in Moxiemanager.     
