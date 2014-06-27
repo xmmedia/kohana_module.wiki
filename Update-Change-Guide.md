@@ -3,11 +3,12 @@ This is mainly because Grunt has lost it's appeal in the developer community. Th
 
 1. Copy [`package.json`](/xmmedia/xm_template/blob/kohana_v3.3/master/package.json) from the XM Template.
 2. Delete the `node_modules` directory and then run `npm install` to install the new node modules. (Deleting the `node_modules` dir is not required, but makes for a cleaner site.)
-2. Add [`gulpfile.js`](/xmmedia/xm_template/blob/kohana_v3.3/master/gulpfile.js) to the root of the site/repo from the XM Template:
-3. Move any additions from `Gruntfile.js` to `gulpfile.js`. Most of these can be added in the paths var. See the [XM Cart setup instructions](/xmmedia/xm_cart/wiki/Setup-Install) for what to put in for the cart.
-2. If the Compass mixin `inline-image()` is used, it can just be replaced with `url()`. The Gulp config has builtin code convert SVG's into data URIs, but can be customized to support other types as well. Gulp is set to inline *all* images within the CSS, so be careful what is set in base64 config.
-5. Remove the `compass` import from all files.
-6. Recompile all files with `gulp`
+3. Add [`gulpfile.js`](/xmmedia/xm_template/blob/kohana_v3.3/master/gulpfile.js) to the root of the site/repo from the XM Template:
+4. Move any additions from `Gruntfile.js` to `gulpfile.js`. Most of these can be added in the paths var. See the [XM Cart setup instructions](/xmmedia/xm_cart/wiki/Setup-Install) for what to put in for the cart.
+5. If the Compass mixin `inline-image()` is used, it can just be replaced with `url()`. The Gulp config has builtin code convert SVG's into data URIs, but can be customized to support other types as well. Gulp is set to inline *all* images within the CSS, so be careful what is set in base64 config.
+6. Remove the `compass` import from all files.
+7. In `base.scss` remove the Compass mixin from the `$debug_msg_img` var value.
+8. Recompile all files with `gulp`
 
 [Commit](/xmmedia/xm_template/commit/cb5687c73ad6fcd59e282789ecf1d5080bb509a5)
 
