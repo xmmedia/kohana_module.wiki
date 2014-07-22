@@ -203,6 +203,14 @@ Add [MoxieManager](http://moxiemanager.com/). (MoxieManager is a paid plugin for
 // add at the top so we can the site's basic config
 require_once('../../../../../application/init.php');
 
+// create the uploads directory if it doesn't exist
+if ( ! is_dir(MOXIEMANAGER_DATA_STORE))	{
+	mkdir(MOXIEMANAGER_DATA_STORE, 02777);
+	chmod(MOXIEMANAGER_DATA_STORE, 02777);
+} else if ( ! is_writable(MOXIEMANAGER_DATA_STORE)) {
+	echo 'Data store directory is not writable';
+}
+
 // change the following config options to (these are located throughout the config file)
 $moxieManagerConfig['filesystem.rootpath'] = 'Uploads=../../../../uploads/images;PDFs=../../../../uploads/pdfs;Default Images=../../../../images';
 $moxieManagerConfig['authenticator.login_page'] = '/login';
