@@ -18,7 +18,7 @@ This is mainly because Grunt has lost it's appeal in the developer community. Th
 [Changes](/xmmedia/xm_template/compare/9fde9fba5599b20b84470ce7403d98bce7208f7a...kohana_v3.3/master) – includes update to jQuery UI
 
 #### 20140601 - TinyMCE/Moxiemanager Config Changes
-A bunch of changes to the configuration to TinyMCE and Moxiemanager. These have been documented in the [TinyMCE & Content Admin page](xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin). Here's the [diffs for the wiki](/xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin/_compare/702b1ff0bd46c5b1ec2f56d69f0594a23555d630...a0aa35daf6447e779a5d65e8c6ae084742be96a5). Includes configuring the favourites, history and cache in Moxiemanager and check for data store directory plus creation.     
+A bunch of changes to the configuration to TinyMCE and Moxiemanager. These have been documented in the [TinyMCE & Content Admin page](/xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin). Here's the [diffs for the wiki](/xmmedia/kohana_module/wiki/TinyMCE-for-Content-Admin/_compare/702b1ff0bd46c5b1ec2f56d69f0594a23555d630...a0aa35daf6447e779a5d65e8c6ae084742be96a5). Includes configuring the favourites, history and cache in Moxiemanager and check for data store directory plus creation.     
 These changes won't break existing installs, but it'd be recommended to do them.
 
 #### May 26, 2014 - Phone with Extension Validation
