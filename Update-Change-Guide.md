@@ -1,3 +1,7 @@
+#### 20140721 - Gulp [svgmin](/ben-eb/gulp-svgmin)
+Adding the svgmin task to gulp to minify SVGs. The task is also set as dependency on the `styles` task to make sure SVGs are minified before being included in the CSS.  
+[Commit](/xmmedia/xm_template/commit/c5cf462809119b3b2ea54b0d0ca73cd52a136bd2)
+
 #### 20140626 - Changing to [Gulp](http://gulpjs.com/), Removing Compass, Sourcemaps
 This is mainly because Grunt has lost it's appeal in the developer community. The CSS shouldn't have any real changes, other than maybe an extra view lines unless you're using a lot of mixins of Compass. New sourcemap files will also be created for JavaScript.
 
