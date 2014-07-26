@@ -12,7 +12,7 @@ This is mainly because Grunt has lost it's appeal in the developer community. Th
 5. The JavaScript source files have been moved into the directory `src` (to help separate them from the minified files – makes it easier in the Gulp watch). This includes the XM module JS files: `html/js/` -> `html/js/src`.
 6. If the Compass mixin `inline-image()` is used, it can just be replaced with `url()`. The Gulp config has builtin code convert SVG's into data URIs, but can be customized to support other types as well. Gulp is set to inline *all* images within the CSS, so be careful what is set in base64 config.
 7. Remove the `compass` import from all files.
-8. In `base.scss` remove the Compass mixin from the `$debug_msg_img` var value.
+8. In `base.scss` remove the Compass mixin from the `$debug_msg_img` var value. Will likely become: `$debug_msg_img: url('/xm/images/message-debug.gif');`
 9. Recompile all files with `gulp`
 
 [Changes](/xmmedia/xm_template/compare/9fde9fba5599b20b84470ce7403d98bce7208f7a...kohana_v3.3/master) – includes update to jQuery UI
