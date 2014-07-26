@@ -1,3 +1,7 @@
+#### 20140725 - Updating [gul-ruby-sass](/sindresorhus/gulp-ruby-sass) to v0.7.0
+gulp-ruby-sass now requires a `container` option when multiple processes are running at the same time, for example: `container : 'local_sass'`   
+[Commit](/xmmedia/xm_template/commit/1267462b72db94a0586a941a66e76a89c101db21)
+
 #### 20140721 - Gulp [svgmin](/ben-eb/gulp-svgmin)
 Adding the svgmin task to gulp to minify SVGs. The task is also set as dependency on the `styles` task to make sure SVGs are minified before being included in the CSS.  
 [Commit](/xmmedia/xm_template/commit/c5cf462809119b3b2ea54b0d0ca73cd52a136bd2)
