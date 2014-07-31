@@ -96,7 +96,7 @@ Add `html/css/tinymce_content.css` by creating the `html/css/scss/tinymce_conten
 }
 ```
 
-Add the TinyMCE config file in `html/js/tinymce_config.js` and make sure it's minified into `html/js/tinymce_config.min.js`. Here's the default config. The main feature may need to be changed is the width of the edit box (currently 760px).
+Add the TinyMCE config file in `html/js/src/tinymce_config.js` and make sure it's minified into `html/js/tinymce_config.min.js`. Here's the default config. The main feature may need to be changed is the width of the edit box (currently 760px).
 ```js
 // the TinyMCE config
 
@@ -193,7 +193,7 @@ $(function() {
 });
 ```
 
-Add this like to `Gruntfile.js` under `uglify`: 
+Add this to `gulp.js`: 
 ```js
 		{
 			dest : 'html/js',
