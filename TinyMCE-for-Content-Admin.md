@@ -81,7 +81,7 @@ define('MOXIEMANAGER_DATA_STORE', '[/path/to/private/uploads]/moxiemanager_data'
 
 Add `html/css/tinymce_content.css` by creating the `html/css/scss/tinymce_content.scss` with something similar to the following. This will be loaded within the TinyMCE editor to control the formatting of the editing box. You'll probably want to copy in some of the CSS used for the content areas of the website.
 ```scss
-@import "compass", "_vars", "_media", "_xm_mixins", "_xm_helpers", "_clearfix";
+@import "_vars", "_media", "_xm_mixins", "_xm_helpers", "_clearfix";
 
 @import "_tinymce";
 
