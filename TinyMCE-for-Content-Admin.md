@@ -193,7 +193,17 @@ $(function() {
 });
 ```
 
-Add this like to `Gruntfile.js` under `uglify`: `'html/js/tinymce_config.min.js' : 'html/js/tinymce_config.js'`
+Add this like to `Gruntfile.js` under `uglify`: 
+```js
+		{
+			dest : 'html/js',
+			destFile : 'tinymce_config.min.js',
+			files :
+				[
+					'html/js/src/tinymce_config.js'
+				]
+		}
+```
 
 [Download the latest version of TinyMCE](http://www.tinymce.com/download/download.php) (last tested with 4.0.26) and put the `tinymce` folder inside `html/js`. (The tinymce folder can be found at `tinymce/js/tinymce` in the TinyMCE archive.)
 
