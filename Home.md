@@ -20,6 +20,7 @@
 * [JS Checkbox Helpers](/xmmedia/kohana_module/wiki/JS-Checkbox-Helpers)
 * [Glyphicons Style Sheet](/xmmedia/kohana_module/wiki/Glyphicons-Style-Sheet)
 * [Custom Login Views](/xmmedia/kohana_module/wiki/Custom-Login-Views)
+* [PHPExcel Generation](/xmmedia/kohana_module/wiki/PHPExcel-Generation)
 
 ### Scripts
 * [Compass](/xmmedia/kohana_module/wiki/Compass)
