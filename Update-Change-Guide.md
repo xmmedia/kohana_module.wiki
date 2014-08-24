@@ -4,7 +4,7 @@ Add new config `application/config/error_admin.php` with the config param `error
 [See what the mean here.](/xmmedia/kohana_module/blob/kohana_v3.3/master/config/xm_mail.php)  
 [Commit](/xmmedia/xm_template/commit/440f9992df2604b61619c8ab946ebee807cf6b6d)
 
-#### 20140725 - Updating [gul-ruby-sass](/sindresorhus/gulp-ruby-sass) to v0.7.0
+#### 20140725 - Updating [gulp-ruby-sass](/sindresorhus/gulp-ruby-sass) to v0.7.0
 gulp-ruby-sass now requires a `container` option when multiple processes are running at the same time, for example: `container : 'local_sass'`   
 [Commit](/xmmedia/xm_template/commit/1267462b72db94a0586a941a66e76a89c101db21)
 
