@@ -1,4 +1,4 @@
-#### 2014103 - `include()` to `file_get_contents()` in `head` view
+#### 2014103 - `include()` to `file_get_contents()` in head view
 Include returns an extra boolean (ends up as `1` in output).
 
 #### 20140728 - Changing how the Debug & Error Emails are Determined
