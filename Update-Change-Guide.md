@@ -1,3 +1,6 @@
+#### 2014103 - `include()` to `file_get_contents()` in `head` view
+Include returns an extra boolean (ends up as `1` in output).
+
 #### 20140728 - Changing how the Debug & Error Emails are Determined
 Add `debug_email` and `allowed_debug_emails` to `application/config/xm_mail.php`. Remove `error_email` and if you don't want all emails copied to an address, remove `log_email`.  
 Add new config `application/config/error_admin.php` with the config param `error_email`.  
