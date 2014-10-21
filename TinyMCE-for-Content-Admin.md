@@ -193,7 +193,7 @@ $(function() {
 });
 ```
 
-Add this to `gulp.js`: 
+Add this to `gulpfile.js`: 
 ```js
 		{
 			dest : 'html/js',
