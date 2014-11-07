@@ -45,7 +45,7 @@ Instead of using `empty()` to determine if a field value is empty on `add`, the 
 #### May 9, 2014 – Modernizr to base.min.js
 Modernizr has been moved to `base.min.js`, while `html5shiv.min.js` has been inlined in the header in an <IE9 conditional. This means adding `modernizr.min.js` to the `base.min.js` uglify config in `Gruntfile.js` and modifying the `head.php` view(s).  
 This changed is based on the comments by [Paul Irish](/Modernizr/Modernizr/issues/878#issuecomment-41448059).  
-[Commit](/xmmedia/xm_template/commit/32121edd77fdeb74f7870471262328abc92fbbb0)
+[Commit](/xmmedia/xm_template/commit/32121edd77fdeb74f7870471262328abc92fbbb0) & [Commit](/xmmedia/xm_template/commit/2f3a9479eb713f9b57dc1c982c515ef86661eb52)
 
 #### May 8, 2014 – Beanstalk Deploy Script Changes
 Changing the Beanstalk deploy script to use `minion` and also making the deploy script executable.  
