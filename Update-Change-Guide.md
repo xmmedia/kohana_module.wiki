@@ -1,4 +1,8 @@
-#### 2014103 - `include()` to `file_get_contents()` in head view
+#### 20150114 - libSASS & CSS Sourcemaps
+Switched to libSASS (from Ruby SASS) which allowed the generation of proper CSS sourcemaps (combined with autoprefixer, etc). There maybe some compatibility problems with libSASS, but there was one in the template: extending multiple classes isn't allowed.
+[Commit](/xmmedia/xm_template/commit/cd9c2f8aa0cdaa1c7a350f9be3a457e17b53428c)
+
+#### 20141107 - `include()` to `file_get_contents()` in head view
 Include returns an extra boolean (ends up as `1` in output).
 
 #### 20140728 - Changing how the Debug & Error Emails are Determined
