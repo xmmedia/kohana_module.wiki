@@ -1,3 +1,11 @@
+#### 20150124 - SASS Media Query Mixins
+Changing the SASS media query mixin names:
+- `respond_to_min()` -> `mq()`
+- `respond_to()` -> `mq_max()`
+- `respond_to_retina()` -> `mq_retina()`
+
+[Commit](/xmmedia/xm_template/commit/f0a5a131eedfd34123d28a59af9ddf81e5290b21)
+
 #### 20150114 - libSASS & CSS Sourcemaps
 Switched to libSASS (from Ruby SASS) which allowed the generation of proper CSS sourcemaps (combined with autoprefixer, etc). There maybe some compatibility problems with libSASS, but there was one in the template: extending multiple classes isn't allowed.  
 [Commit](/xmmedia/xm_template/commit/cd9c2f8aa0cdaa1c7a350f9be3a457e17b53428c) & [Commit](/xmmedia/xm_template/commit/265847b9c0914eb8a16717b04912e76fdf044146)
