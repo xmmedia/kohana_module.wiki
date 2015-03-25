@@ -15,7 +15,7 @@ Includes `thankyou=1` query parameter to help tracking in Google Analytics.
 			->set_table_columns('ip_address', 'edit_flag', FALSE);
 
 		if ( ! empty($_POST)) {
-			$verification_email = UTF8::trim($this->request->post('email'));
+			$verification_email = trim($this->request->post('email'));
 			if ( ! empty($verification_email)) {
 				Message::add('Thank you for filling out the contact form.', Message::$error);
 				Kohana::$log->add(Kohana_Log::INFO, 'Spam Contact submission received: hidden email field filled out')->write();
