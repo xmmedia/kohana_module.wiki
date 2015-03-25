@@ -50,7 +50,7 @@ Includes `thankyou=1` query parameter to help tracking in Google Analytics.
 
 		$contact->set_mode('add');
 
-		$this->template->page_title = 'Contact Us - ' . $this->page_title_append;
+		$this->template->page_title = 'Contact Us | ' . $this->page_title_append;
 		$this->template->body_html = View::factory('pages/contact')
 			->set('message', Message::display())
 			->bind('contact', $contact);
