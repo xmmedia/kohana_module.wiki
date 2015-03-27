@@ -1,7 +1,7 @@
 To create a separate Glyphicons style sheet, create the file `glyphicons.scss` with the following in it:
 
 ```scss
-@import "_vars", "_media", "_xm_mixins", "_xm_helpers", "_clearfix";
+@import "_vars", "_media", "../../xm/css/sass/_xm_mixins", "../../xm/css/sass/_xm_helpers", "_clearfix";
 
 @import "_glyphicons";
 ```
