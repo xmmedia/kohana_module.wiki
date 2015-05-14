@@ -11,6 +11,7 @@ Before starting, you may want to empty the `content` table: `TRUNCATE content;`
   - Content – The actual content. I would recommend copying the HTML into the source view (Tools > Source code) as this will probably result in a cleaner starting point. Only move the content that won't be messed up by the editor/WYSIWYG (TinyMCE) when edited by the user.
 1. Once added, the HTML in the view can be replaced with: `<?php echo Content::display('[code]'); ?>` where `[code]` is replaced with the code entered in step #2.
 
+### Reusable View
 If any of the views are duplicates other than the code for the content, it's also possible to create a `default` view that can be reused. The view might be named `default` and put directly in the `application/views` folder and would look something like:
 ```php
 <div class="container">
@@ -24,6 +25,7 @@ $this->template->body_html = View::factory('default')
 	->set('content', '[code]');
 ```
 
+### Finalizing/Releasing
 After some or all of the content is moved into the admin, and you want to release the changes:
 
 1. Create a new change script. In here you'll put the export/dump from MySQL to recreate the records on the live site. If you truncated the `content` table, the first line will need to be: `TRUNCATE content;`
