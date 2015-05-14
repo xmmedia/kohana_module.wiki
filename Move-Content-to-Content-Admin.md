@@ -12,11 +12,16 @@ Before starting, you may want to empty the `content` table: `TRUNCATE content;`
 1. Once added, the HTML in the view can be replaced with: `<?php echo Content::display('[code]'); ?>` where `[code]` is replaced with the code entered in step #2.
 
 If any of the views are duplicates other than the code for the content, it's also possible to create a `default` view that can be reused. The view might be named `default` and put directly in the `application/views` folder and would look something like:
-
 ```php
 <div class="container">
 	<?php echo Content::display($content); ?>
 </div>
+```
+
+Using it would look something like:
+```php
+$this->template->body_html = View::factory('default')
+	->set('content', '[code]');
 ```
 
 After some or all of the content is moved into the admin, and you want to release the changes:
