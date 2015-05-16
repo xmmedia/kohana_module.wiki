@@ -58,7 +58,7 @@ CREATE TABLE `user_reset` (
 ```
 
 ### CSS
-1. Change all cl4 imports and mixins (a find/replace will probably work). In most cases, cl4 changes to xm (although there are like yo be few of these).
+1. Change all cl4 imports and mixins (a find/replace will probably work). In most cases, cl4 changes to xm (although there will likely be a few of these).
 2. Copy the compass scripts from the template site.
 3. Remove the the cl4 folders and sprite images inside the images dir.
 4. Update the `base.scss`, `_login.scss`, `_private_nav.scss`, `_media.scss`, and `_normalize.scss` (careful if you need need old IE support) from the template—may need to re-add the additional menus to lists/items.
