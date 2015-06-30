@@ -114,7 +114,7 @@ $(function() {
 			"advlist autolink lists link image charmap hr",
 			"searchreplace wordcount visualblocks visualchars code fullscreen",
 			"media nonbreaking table contextmenu",
-			"paste textcolor moxiemanager spellchecker"
+			"paste textcolor imagetools moxiemanager spellchecker"
 		],
 
 		menubar: "edit insert view format table tools",
