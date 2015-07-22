@@ -16,7 +16,7 @@ Copy these files from the [XM Template](https://github.com/xmmedia/xm_template) 
 * `Gruntfile.js`
 * `.gitignore` (either copy or just add `npm_modules` to the list)
 
-Remove the `//@codekit-prepend`'s from the JS files.
+Remove the `//@codekit-prepend`'s from the JS files (if needed).
 
 The run `npm install`. This will download and install all the modules listed in `package.json`.
 
