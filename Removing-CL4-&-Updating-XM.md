@@ -9,7 +9,7 @@ Additional changes are included on the [Adding Grunt, Error Admin & Nav](https:/
 
 ### Submodules
 
-The cl4, cl4base, cl4_docroot modules need to be removed.
+The cl4, cl4base, cl4_docroot modules need to be removed. This can either be done by following the instructions below or by right clicking on the submodules in Tower.
 
 1. Delete the relevant section from the .gitmodules file.
 2. Delete the relevant section from .git/config.
